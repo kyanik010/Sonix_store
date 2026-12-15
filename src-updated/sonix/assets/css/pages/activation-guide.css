@@ -1,0 +1,364 @@
+/* ═══════════════════════════════════════════════════
+   LEO-STORE INSPIRED ACTIVATION GUIDE (PREMIUM SONIX DESIGN)
+   ═══════════════════════════════════════════════════ */
+.act-guide-wrap {
+    padding: 20px 0 70px;
+}
+
+/* ── 1. Hero Header ── */
+.act-hero {
+    text-align: center;
+    padding: 40px 15px 35px;
+    position: relative;
+    border-radius: 24px;
+    background: radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.12) 0%, transparent 70%);
+    margin-bottom: 25px;
+}
+.act-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    color: #F59E0B;
+    padding: 6px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.15);
+}
+.act-hero-title {
+    font-family: 'The Year of Handicrafts', 'theyearofhandicrafts', 'Cairo', sans-serif;
+    font-size: clamp(26px, 4.5vw, 44px);
+    font-weight: 900;
+    line-height: 1.35;
+    margin-bottom: 14px;
+    color: var(--text-main);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+[data-theme="dark"] .act-hero-title,
+[data-theme="dark-luxury"] .act-hero-title,
+[data-theme="dark-premium"] .act-hero-title {
+    color: #FFFFFF !important;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8), 0 0 25px rgba(245, 158, 11, 0.25) !important;
+}
+
+.act-hero-subtitle {
+    font-size: clamp(14px, 2vw, 16.5px);
+    color: var(--text-muted);
+    font-weight: 600;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.65;
+}
+
+/* ── 2. Device Picker Section ── */
+.act-device-selector-sec {
+    max-width: 1000px;
+    margin: 0 auto 40px;
+}
+.act-sec-title {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 800;
+    color: #F59E0B;
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.act-sec-title::before,
+.act-sec-title::after {
+    content: '';
+    flex: 1;
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.4), transparent);
+    max-width: 180px;
+}
+
+.act-groups-container {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.act-group-block {
+    text-align: center;
+}
+.act-group-label {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.act-device-grid {
+    display: grid;
+    gap: 14px;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 130px));
+}
+.act-device-grid.cols-4 {
+    grid-template-columns: repeat(4, 130px);
+}
+.act-device-grid.cols-2 {
+    grid-template-columns: repeat(2, 130px);
+}
+
+@media (max-width: 640px) {
+    .act-device-grid.cols-4,
+    .act-device-grid.cols-2 {
+        grid-template-columns: repeat(2, minmax(110px, 140px));
+        gap: 10px;
+    }
+}
+
+.act-device-card {
+    aspect-ratio: 1;
+    background: var(--bg-card);
+    border: 2px solid var(--border);
+    border-radius: 18px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 10px;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    position: relative;
+    overflow: hidden;
+}
+.act-device-card:hover {
+    border-color: #F59E0B;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.2);
+}
+.act-device-card.active {
+    background: linear-gradient(145deg, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0.06) 100%) !important;
+    border-color: #F59E0B !important;
+    box-shadow: 0 0 0 1.5px #F59E0B, 0 8px 25px rgba(245, 158, 11, 0.3) !important;
+    transform: translateY(-3px);
+}
+
+.act-card-icon {
+    font-size: 32px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 2px 6px rgba(0,0,0,0.15));
+}
+.act-card-name {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--text-main);
+    line-height: 1.35;
+    transition: color 0.2s ease;
+}
+.act-device-card.active .act-card-name {
+    color: #F59E0B !important;
+}
+
+/* ── 3. Device Panels ── */
+.act-panels-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+.act-panel {
+    display: none;
+}
+.act-panel.active {
+    display: block;
+    animation: actFadeIn 0.35s ease;
+}
+
+@keyframes actFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.act-panel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+@media (max-width: 860px) {
+    .act-panel-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* Steps Card */
+.act-steps-card {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+[data-theme="dark"] .act-steps-card,
+[data-theme="dark-luxury"] .act-steps-card,
+[data-theme="dark-premium"] .act-steps-card {
+    background: #111A28;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.act-card-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: #F59E0B;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.act-card-title i {
+    font-size: 18px;
+}
+
+.act-steps-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-grow: 1;
+}
+
+.act-step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.act-step-num {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #D97706, #F59E0B);
+    color: #0F172A;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 14px;
+    box-shadow: 0 3px 10px rgba(245, 158, 11, 0.35);
+}
+
+.act-step-text {
+    color: var(--text-main);
+    line-height: 1.65;
+    font-size: 14.5px;
+    font-weight: 600;
+    padding-top: 3px;
+}
+
+.act-note-box {
+    margin-top: 20px;
+    background: rgba(245, 158, 11, 0.1);
+    border: 1.5px solid rgba(245, 158, 11, 0.3);
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #F59E0B;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.act-dl-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+    color: #0F172A !important;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 14.5px;
+    margin-top: 22px;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
+    width: 100%;
+}
+.act-dl-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 26px rgba(245, 158, 11, 0.5);
+    filter: brightness(1.06);
+}
+
+/* Video Card */
+.act-video-card {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+[data-theme="dark"] .act-video-card,
+[data-theme="dark-luxury"] .act-video-card,
+[data-theme="dark-premium"] .act-video-card {
+    background: #111A28;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.act-video-wrap {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #000000;
+    flex: 1;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.act-video-wrap iframe,
+.act-video-wrap video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 14px;
+}
+
+.act-no-video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    color: var(--text-muted);
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    background: rgba(0, 0, 0, 0.04);
+    border-radius: 14px;
+    border: 1.5px dashed var(--border);
+}
+.act-no-video-icon {
+    font-size: 42px;
+    opacity: 0.45;
+}

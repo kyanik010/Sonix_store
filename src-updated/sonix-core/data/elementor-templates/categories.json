@@ -1,0 +1,46 @@
+{
+  "title": "SONIX - الأقسام والتصنيفات",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "templates/template-fullwidth-elementor.php"
+  },
+  "content": [
+    {
+      "id": "02402e0",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "d9f544a",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "445ec73",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-categories-grid",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

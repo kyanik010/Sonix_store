@@ -1,0 +1,20 @@
+/*
+Theme Name: SONIX
+Theme URI: https://github.com/kyanik010/Store1
+Author: SONIX
+Author URI: https://github.com/kyanik010/Store1
+Description: قالب ووردبريس مخصص لمتجر SONIX للاشتراكات والخدمات الرقمية، متوافق بالكامل مع WooCommerce واللغة العربية RTL ويحافظ على الهوية البصرية الأصلية للمتجر (الثيم الأبيض الرسمي والثيم الليلي الفاخر).
+Version: 2.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+WC requires at least: 7.0
+WC tested up to: 9.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: sonix
+Domain Path: /languages
+Tags: rtl-language-support, e-commerce, woocommerce, custom-menu, custom-logo, featured-images, theme-options, arabic
+*/
+
+/* All base, layout, 3D card, and page styles are enqueued modularly from assets/css/ via inc/enqueue.php. */

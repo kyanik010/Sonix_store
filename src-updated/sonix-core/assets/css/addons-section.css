@@ -1,0 +1,315 @@
+/* SONIX «3 إضافات مستحيل تتخلى عنها» Section & Responsive Side-by-Side Layout */
+.sonix-addons-section {
+    padding: 56px 0;
+    direction: rtl;
+    background: #ffffff;
+}
+
+[data-theme="dark-luxury"] .sonix-addons-section {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.sonix-addons-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.sonix-addons-title {
+    font-family: 'Cairo', 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: clamp(22px, 3.4vw, 32px);
+    font-weight: 900;
+    color: var(--text-main, #0F172A);
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+}
+
+.sonix-addons-desc {
+    font-size: clamp(13.5px, 1.8vw, 15.5px);
+    color: var(--text-muted, #64748B);
+    margin: 0 auto;
+    max-width: 560px;
+    line-height: 1.6;
+}
+
+.sonix-addons-stack {
+    max-width: 780px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Prominent Standalone SONIX App Showcase Block (Not a WC Product Card) */
+.sonix-addon-app-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+[data-theme="dark-luxury"] .sonix-addon-app-card {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.sonix-addon-app-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.sonix-addon-app-media {
+    flex: 0 0 auto;
+    width: 112px;
+    height: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sonix-addon-app-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.sonix-addon-app-info {
+    flex: 1 1 auto;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sonix-addon-app-title {
+    font-family: 'Cairo', 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: clamp(20px, 2.8vw, 26px);
+    font-weight: 900;
+    color: #0F172A;
+    margin: 0;
+}
+
+[data-theme="dark-luxury"] .sonix-addon-app-title {
+    color: #FFFFFF;
+}
+
+.sonix-addon-app-sub {
+    font-size: 13.5px;
+    color: #64748B;
+    margin: 0;
+}
+
+[data-theme="dark-luxury"] .sonix-addon-app-sub {
+    color: #CBD5E1;
+}
+
+.sonix-addon-app-action {
+    flex: 0 0 auto;
+}
+
+.sonix-addon-app-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 26px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--sonix-brand-primary, #7B1E1E) 0%, #992626 100%);
+    color: #FFFFFF !important;
+    font-size: 14.5px;
+    font-weight: 800;
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-shadow: 0 4px 14px rgba(123, 30, 30, 0.25);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.sonix-addon-app-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+}
+
+/* Two WooCommerce Product Cards: Strictly Side-by-Side Horizontal Row on Desktop, Mobile & TV */
+.sonix-addons-products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.sonix-addon-product-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    min-width: 0;
+}
+
+[data-theme="dark-luxury"] .sonix-addon-product-card {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.sonix-addon-product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.sonix-addon-prod-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 14px 8px;
+    background: transparent;
+}
+
+.sonix-addon-prod-thumb img {
+    width: 100%;
+    max-width: 170px;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+}
+
+.sonix-addon-prod-body {
+    padding: 8px 14px 14px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sonix-addon-prod-title {
+    font-family: 'Cairo', 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: clamp(14px, 2.2vw, 18px);
+    font-weight: 800;
+    color: #0F172A;
+    text-decoration: none !important;
+    line-height: 1.35;
+}
+
+[data-theme="dark-luxury"] .sonix-addon-prod-title {
+    color: #FFFFFF;
+}
+
+.sonix-addon-prod-price {
+    font-family: 'Segoe UI', 'Cairo', sans-serif;
+    font-size: clamp(15px, 2.4vw, 19px);
+    font-weight: 900;
+    color: var(--sonix-brand-primary, #7B1E1E);
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+}
+
+[data-theme="dark-luxury"] .sonix-addon-prod-price {
+    color: #F59E0B;
+}
+
+.sonix-addon-prod-currency {
+    font-size: 0.78em;
+    font-weight: 800;
+}
+
+.sonix-addon-prod-pending {
+    font-size: 12px;
+    font-weight: 700;
+    color: #64748B;
+}
+
+.sonix-addon-prod-footer {
+    display: flex;
+}
+
+.sonix-addon-prod-cta {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 13px 10px;
+    background: var(--sonix-addons-btn-bg, #323A51);
+    color: #FFFFFF !important;
+    font-size: clamp(12.5px, 1.8vw, 15px);
+    font-weight: 800;
+    text-decoration: none !important;
+    border: none;
+    transition: filter 0.2s ease;
+}
+
+.sonix-addon-prod-cta:hover {
+    filter: brightness(1.1);
+}
+
+.sonix-addon-prod-cta.is-disabled {
+    opacity: 0.65;
+    cursor: default;
+}
+
+/* Mobile Tuning: MUST keep 2 product cards side-by-side in 1 horizontal row down to 320px */
+@media (max-width: 640px) {
+    .sonix-addons-section {
+        padding: 36px 0;
+    }
+    .sonix-addon-app-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px 16px;
+        gap: 14px;
+    }
+    .sonix-addon-app-media {
+        width: 88px;
+        height: 88px;
+    }
+    .sonix-addon-app-info {
+        text-align: center;
+    }
+    .sonix-addon-app-btn {
+        padding: 10px 22px;
+        font-size: 13.5px;
+    }
+    .sonix-addons-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px;
+    }
+    .sonix-addon-product-card {
+        border-radius: 14px;
+    }
+    .sonix-addon-prod-thumb {
+        padding: 12px 8px 4px;
+    }
+    .sonix-addon-prod-thumb img {
+        max-width: 110px;
+    }
+    .sonix-addon-prod-body {
+        padding: 6px 8px 10px;
+    }
+    .sonix-addon-prod-cta {
+        padding: 10px 6px;
+        font-size: 12px;
+    }
+}
+
+/* TV / Wide Display Scaling */
+@media (min-width: 1600px) {
+    .sonix-addons-stack {
+        max-width: 920px;
+    }
+    .sonix-addons-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+}

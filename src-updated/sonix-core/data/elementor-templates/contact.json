@@ -1,0 +1,46 @@
+{
+  "title": "SONIX - تواصل معنا",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "templates/template-fullwidth-elementor.php"
+  },
+  "content": [
+    {
+      "id": "d1a054d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "84d6b4b",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "faf21d5",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-contact-center",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

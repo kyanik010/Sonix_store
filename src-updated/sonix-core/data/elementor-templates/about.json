@@ -1,0 +1,46 @@
+{
+  "title": "SONIX - من نحن",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "templates/template-fullwidth-elementor.php"
+  },
+  "content": [
+    {
+      "id": "fc098e2",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b0b1799",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "088c588",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-about-sections",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

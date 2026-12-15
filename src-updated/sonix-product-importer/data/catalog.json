@@ -1,0 +1,538 @@
+{
+  "store": {
+    "name": "SONIX",
+    "currency": "SAR",
+    "whatsapp": "966548295936",
+    "freelance_cert": "FL-306169469",
+    "trusted_cert": "TQ-1P0CBN",
+    "trusted_reviews_count": "6,094"
+  },
+  "categories": [
+    {
+      "slug": "android",
+      "name": "اجهزة الاندرويد",
+      "description": "جميع الاشتراكات المتوافقة مع اجهزة الاندرويد (جوالات اندرويد، شاومي، TV Box، وشاشات أندرويد)",
+      "image": "assets/images/categories/category-android.png"
+    },
+    {
+      "slug": "apple",
+      "name": "أجهزة آبل(الايفون)",
+      "description": "تصفح الباقات المتوافقة مع iPhone و iPad و Apple TV و Mac بتفعيل فوري",
+      "image": "assets/images/categories/category-apple.png"
+    },
+    {
+      "slug": "smart-tv",
+      "name": "اجهزة ال( Pc +الشاشات)",
+      "description": "اشتراكات شاشات سمارت Samsung & LG وأجهزة الكمبيوتر Windows & Mac",
+      "image": "assets/images/categories/category-smart-tv-pc.png"
+    }
+  ],
+  "servers": [
+    {
+      "key": "neo",
+      "name": "اشتراك sonix",
+      "tagline": "بث مستقر وجودة 4K ⚡",
+      "description": "اشتراك sonix بجودة عالية وثبات فائق على الأجهزة المختلفة",
+      "logo": "assets/images/brands/neo-logo.png",
+      "order": 1
+    },
+    {
+      "key": "vulture",
+      "name": "اشتراك فولتشر",
+      "tagline": "بث مستقر وجودة 4K ⚡",
+      "description": "اشتراك فولتشر عالي الثبات والجودة، يضم آلاف القنوات المباشرة ومكتبة ضخمة من الأفلام والمسلسلات مع تفعيل فوري وضمان شامل.",
+      "logo": "assets/images/brands/vulture-logo.png",
+      "order": 2
+    },
+    {
+      "key": "4klike",
+      "name": "اشتراك 4KLike",
+      "tagline": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "description": "الباقة الاقتصادية بثبات فائق وجودة عالية على جميع الأجهزة.",
+      "logo": "assets/images/brands/4klike-logo.png",
+      "order": 3
+    },
+    {
+      "key": "falcon",
+      "name": "اشتراك فالكون",
+      "tagline": "بث مستقر وجودة 4K ⚡",
+      "description": "سيرفر عالي الثبات والجودة، يضم آلاف القنوات المباشرة ومكتبة ضخمة من الأفلام والمسلسلات 4K / FHD.",
+      "logo": "assets/images/brands/falcon-logo.png",
+      "order": 4
+    },
+    {
+      "key": "xline",
+      "name": "اشتراك Xline",
+      "tagline": "الجودة عالية 4K حقيقي وثبات فائق",
+      "description": "سيرفر Xline للبث المباشر بجودة عالية وثبات فائق",
+      "logo": "assets/images/brands/xline-logo.png",
+      "order": 5
+    }
+  ],
+  "products": [
+    {
+      "source_id": "60",
+      "sku": "SONIX-NEO-1M",
+      "slug": "neo-iptv-full-year-smart-tv-pc-84cf77eef7fd5",
+      "title": "اشتراك SONIX شهر",
+      "subtitle": "اشتراك SONIX شهر – تجربة ترفيهية متكاملة",
+      "regular_price": "50.00",
+      "sale_price": "",
+      "price": "50.00",
+      "server_key": "neo",
+      "server_name": "اشتراك sonix",
+      "duration": "شهر واحد",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1140,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/neo-1-month.png",
+      "short_description": "اشتراك SONIX شهر – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك sonix IPTV لمدة شهر </h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك SONIX لمدة شهر كاملة بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر متجر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك SONIX (شهر كاملة)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك SONIX؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك SONIX</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك SONIX لمدة شهر كاملة وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 1
+    },
+    {
+      "source_id": "52",
+      "sku": "SONIX-NEO-3M",
+      "slug": "neo-iptv-3-months-android-f4e0db97c3fc5",
+      "title": "اشتراك SONIX 3 اشهور",
+      "subtitle": "اشتراك SONIX 3 اشهور – تجربة ترفيهية متكاملة",
+      "regular_price": "99.00",
+      "sale_price": "",
+      "price": "99.00",
+      "server_key": "neo",
+      "server_name": "اشتراك sonix",
+      "duration": "3 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1288,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/neo-3-months.png",
+      "short_description": "اشتراك SONIX 3 اشهور – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك sonix IPTV لمدة 3 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك SONIX لمدة 3 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك SONIX (3 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك SONIX؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك SONIX</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك SONIX لمدة 3 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 2
+    },
+    {
+      "source_id": "53",
+      "sku": "SONIX-NEO-6M",
+      "slug": "neo-iptv-6-months-android-a4102823efe80",
+      "title": "اشتراك SONIX 6 اشهور",
+      "subtitle": "اشتراك SONIX 6 اشهور – تجربة ترفيهية متكاملة",
+      "regular_price": "149.00",
+      "sale_price": "",
+      "price": "149.00",
+      "server_key": "neo",
+      "server_name": "اشتراك sonix",
+      "duration": "6 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1332,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/neo-6-months.png",
+      "short_description": "اشتراك SONIX 6 اشهور – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك sonix IPTV لمدة 6 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك SONIX لمدة 6 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك SONIX (6 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك SONIX؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك SONIX</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك SONIX لمدة 6 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 3
+    },
+    {
+      "source_id": "54",
+      "sku": "SONIX-NEO-12M",
+      "slug": "neo-iptv-full-year-android-33deccea67d9d",
+      "title": "اشتراك SONIX سنة - كامل",
+      "subtitle": "اشتراك SONIX سنة - كامل – تجربة ترفيهية متكاملة",
+      "regular_price": "280.00",
+      "sale_price": "",
+      "price": "280.00",
+      "server_key": "neo",
+      "server_name": "اشتراك sonix",
+      "duration": "سنة كاملة",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1376,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/neo-1-year.png",
+      "short_description": "اشتراك SONIX سنة - كامل – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك sonix IPTV لمدة سنة كاملة</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك SONIX لمدة سنة كاملة بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك SONIX (سنة كاملة)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك SONIX؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك SONIX</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك SONIX لمدة سنة كاملة وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 4
+    },
+    {
+      "source_id": "61",
+      "sku": "SONIX-VULTURE-3M",
+      "slug": "vulture-tv-iptv-3-months-android-a2d7587848",
+      "title": "اشتراك فولتشر 3 اشهر",
+      "subtitle": "اشتراك فولتشر 3 اشهر – تجربة ترفيهية متكاملة",
+      "regular_price": "75.00",
+      "sale_price": "",
+      "price": "75.00",
+      "server_key": "vulture",
+      "server_name": "اشتراك فولتشر",
+      "duration": "3 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1184,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/vulture-3-months.png",
+      "short_description": "اشتراك فولتشر 3 اشهر – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر فولتشر IPTV لمدة 3 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك فولتشر لمدة 3 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر متجر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك فولتشر (3 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك فولتشر؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك فولتشر</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك فولتشر لمدة 3 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 5
+    },
+    {
+      "source_id": "62",
+      "sku": "SONIX-VULTURE-6M",
+      "slug": "vulture-tv-iptv-6-months-android-324709168d",
+      "title": "اشتراك فولتشر 6 اشهر",
+      "subtitle": "اشتراك فولتشر 6 اشهر – تجربة ترفيهية متكاملة",
+      "regular_price": "120.00",
+      "sale_price": "100.00",
+      "price": "100.00",
+      "server_key": "vulture",
+      "server_name": "اشتراك فولتشر",
+      "duration": "6 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1228,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/vulture-6-months.png",
+      "short_description": "اشتراك فولتشر 6 اشهر – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر فولتشر IPTV لمدة 6 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك فولتشر لمدة 6 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر متجر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك فولتشر (6 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك فولتشر؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك فولتشر</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك فولتشر لمدة 6 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 6
+    },
+    {
+      "source_id": "63",
+      "sku": "SONIX-VULTURE-12M",
+      "slug": "vulture-tv-iptv-1-year-android-807a68c08a",
+      "title": "اشتراك فولتشر — سنة كاملة",
+      "subtitle": "اشتراك فولتشر — سنة كاملة – تجربة ترفيهية متكاملة",
+      "regular_price": "170.00",
+      "sale_price": "150.00",
+      "price": "150.00",
+      "server_key": "vulture",
+      "server_name": "اشتراك فولتشر",
+      "duration": "سنة كاملة",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1272,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/vulture-1-year.png",
+      "short_description": "اشتراك فولتشر — سنة كاملة – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر فولتشر IPTV لمدة سنة كاملة</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك فولتشر لمدة سنة كاملة بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر متجر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك فولتشر (سنة كاملة)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك فولتشر؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك فولتشر</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك فولتشر لمدة سنة كاملة وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 7
+    },
+    {
+      "source_id": "70",
+      "sku": "SONIX-4KLIKE-3M",
+      "slug": "4klike-iptv-3-months",
+      "title": "اشتراك 4KLike لمدة 3 أشهر",
+      "subtitle": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "regular_price": "35.00",
+      "sale_price": "",
+      "price": "35.00",
+      "server_key": "4klike",
+      "server_name": "اشتراك 4KLike",
+      "duration": "3 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1080,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/4klike-3-months.png",
+      "short_description": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر 4KLike IPTV لمدة 3 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك 4KLike لمدة 3 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك 4KLike (3 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك 4KLike؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك 4KLike</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك 4KLike لمدة 3 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 8
+    },
+    {
+      "source_id": "76",
+      "sku": "SONIX-4KLIKE-6M",
+      "slug": "4klike-iptv-6-months",
+      "title": "اشتراك 4KLike لمدة 6 أشهر",
+      "subtitle": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "regular_price": "75.00",
+      "sale_price": "",
+      "price": "75.00",
+      "server_key": "4klike",
+      "server_name": "اشتراك 4KLike",
+      "duration": "6 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1344,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/4klike-6-months.png",
+      "short_description": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر 4KLike IPTV لمدة 6 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك 4KLike لمدة 6 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك 4KLike (6 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك 4KLike؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك 4KLike</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك 4KLike لمدة 6 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 9
+    },
+    {
+      "source_id": "72",
+      "sku": "SONIX-4KLIKE-12M",
+      "slug": "4klike-iptv-1-year",
+      "title": "اشتراك 4KLike لمدة سنة",
+      "subtitle": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "regular_price": "100.00",
+      "sale_price": "",
+      "price": "100.00",
+      "server_key": "4klike",
+      "server_name": "اشتراك 4KLike",
+      "duration": "سنة كاملة",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1168,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/4klike-1-year.png",
+      "short_description": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر 4KLike IPTV لمدة سنة كاملة</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك 4KLike لمدة سنة كاملة بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك 4KLike (سنة كاملة)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك 4KLike؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك 4KLike</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك 4KLike لمدة سنة كاملة وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 10
+    },
+    {
+      "source_id": "25",
+      "sku": "SONIX-FALCON-3M",
+      "slug": "ashtrak-falcon-iptv-3-androyd-x8kaql",
+      "title": "اشتراك فالكون 3 أشهور",
+      "subtitle": "اشتراك فالكون 3 أشهور – تجربة ترفيهية متكاملة",
+      "regular_price": "130.00",
+      "sale_price": "",
+      "price": "130.00",
+      "server_key": "falcon",
+      "server_name": "اشتراك فالكون",
+      "duration": "3 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1100,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/falcon-3-months.png",
+      "short_description": "اشتراك فالكون 3 أشهور – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر فالكون IPTV لمدة 3 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك فالكون لمدة 3 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك فالكون (3 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك فالكون؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك فالكون</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك فالكون لمدة 3 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 11
+    },
+    {
+      "source_id": "26",
+      "sku": "SONIX-FALCON-6M",
+      "slug": "ashtrak-falcon-iptv-6-androyd-by7gh7",
+      "title": "اشتراك فالكون 6 أشهور",
+      "subtitle": "اشتراك فالكون 6 أشهور – تجربة ترفيهية متكاملة",
+      "regular_price": "200.00",
+      "sale_price": "180.00",
+      "price": "180.00",
+      "server_key": "falcon",
+      "server_name": "اشتراك فالكون",
+      "duration": "6 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1100,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/falcon-6-months.png",
+      "short_description": "اشتراك فالكون 6 أشهور – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر فالكون IPTV لمدة 6 شهور</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك فالكون لمدة 6 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك فالكون (6 شهور)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك فالكون؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك فالكون</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك فالكون لمدة 6 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 12
+    },
+    {
+      "source_id": "27",
+      "sku": "SONIX-FALCON-12M",
+      "slug": "ashtrak-falcon-iptv-12-androyd-gsac9a",
+      "title": "اشتراك فالكون سنة كامل",
+      "subtitle": "اشتراك فالكون سنة كامل – تجربة ترفيهية متكاملة",
+      "regular_price": "250.00",
+      "sale_price": "",
+      "price": "250.00",
+      "server_key": "falcon",
+      "server_name": "اشتراك فالكون",
+      "duration": "سنة كاملة",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1100,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/falcon-1-year.png",
+      "short_description": "اشتراك فالكون سنة كامل – تجربة ترفيهية متكاملة",
+      "description_html": "<div class=\"hulk-desc-wrapper\">\n    <div class=\"hulk-intro-box\">\n        <h4 class=\"hulk-main-highlight\">اشتراك سيرفر فالكون IPTV لمدة سنة كاملة</h4>\n        <p class=\"hulk-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"hulk-summary-p\">استمتع مع اشتراك فالكون لمدة سنة كاملة بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⭐ مميزات اشتراك فالكون (سنة كاملة)</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📺 ماذا يضم اشتراك فالكون؟</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">📱 الأجهزة المتوافقة مع اشتراك فالكون</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"hulk-desc-section\">\n        <h3 class=\"hulk-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"hulk-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك فالكون لمدة سنة كاملة وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 13
+    },
+    {
+      "source_id": "13",
+      "sku": "SONIX-XLINE-3M",
+      "slug": "xline-iptv-3-months",
+      "title": "اشتراك Xline 3 أشهر",
+      "subtitle": "ثبات فائق وجودة 4K على جميع الأجهزة",
+      "regular_price": "130.00",
+      "sale_price": "100.00",
+      "price": "100.00",
+      "server_key": "xline",
+      "server_name": "اشتراك Xline",
+      "duration": "3 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1184,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/xline-3-months.jpg",
+      "short_description": "ثبات فائق وجودة 4K على جميع الأجهزة",
+      "description_html": "<div class=\"xline-desc-wrapper\">\n    <div class=\"xline-intro-box\">\n        <h4 class=\"xline-main-highlight\">اشتراك سيرفر Xline IPTV لمدة 3 شهور</h4>\n        <p class=\"xline-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"xline-summary-p\">استمتع مع اشتراك Xline لمدة 3 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">⭐ مميزات اشتراك Xline (3 شهور)</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">📺 ماذا يضم اشتراك Xline؟</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">📱 الأجهزة المتوافقة مع اشتراك Xline</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك Xline لمدة 3 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 14
+    },
+    {
+      "source_id": "14",
+      "sku": "SONIX-XLINE-6M",
+      "slug": "xline-iptv-6-months",
+      "title": "اشتراك Xline 6 أشهر",
+      "subtitle": "ثبات فائق وجودة 4K على جميع الأجهزة",
+      "regular_price": "180.00",
+      "sale_price": "150.00",
+      "price": "150.00",
+      "server_key": "xline",
+      "server_name": "اشتراك Xline",
+      "duration": "6 أشهر",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1228,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/xline-6-months.jpg",
+      "short_description": "ثبات فائق وجودة 4K على جميع الأجهزة",
+      "description_html": "<div class=\"xline-desc-wrapper\">\n    <div class=\"xline-intro-box\">\n        <h4 class=\"xline-main-highlight\">اشتراك سيرفر Xline IPTV لمدة 6 شهور</h4>\n        <p class=\"xline-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"xline-summary-p\">استمتع مع اشتراك Xline لمدة 6 شهور بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">⭐ مميزات اشتراك Xline (6 شهور)</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">📺 ماذا يضم اشتراك Xline؟</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">📱 الأجهزة المتوافقة مع اشتراك Xline</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك Xline لمدة 6 شهور وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 15
+    },
+    {
+      "source_id": "15",
+      "sku": "SONIX-XLINE-12M",
+      "slug": "xline-iptv-1-year",
+      "title": "اشتراك Xline سنة",
+      "subtitle": "ثبات فائق وجودة 4K على جميع الأجهزة",
+      "regular_price": "290.00",
+      "sale_price": "250.00",
+      "price": "250.00",
+      "server_key": "xline",
+      "server_name": "اشتراك Xline",
+      "duration": "سنة كاملة",
+      "categories": [
+        "android",
+        "apple",
+        "smart-tv"
+      ],
+      "sales_count": 1272,
+      "rating_avg": "4.97",
+      "rating_count": 98,
+      "features": [
+        "جودة البث: تدعم 4K / FHD / HD / SD",
+        "الأجهزة المدعومة: الشاشات الذكية، أندرويد، آيفون، أبل تي في، الكمبيوتر، والشاشات العادية عبر القطع"
+      ],
+      "image": "assets/images/products/xline-1-year.jpg",
+      "short_description": "ثبات فائق وجودة 4K على جميع الأجهزة",
+      "description_html": "<div class=\"xline-desc-wrapper\">\n    <div class=\"xline-intro-box\">\n        <h4 class=\"xline-main-highlight\">اشتراك سيرفر Xline IPTV لمدة سنة كاملة</h4>\n        <p class=\"xline-intro-text\">مخصص لجميع أجهزة وشاشات وهواتف الأندرويد، الآيفون، الشاشات الذكية والرسيفرات بجودة 4K وثبات عالي طوال فترة الاشتراك.</p>\n        <p class=\"xline-summary-p\">استمتع مع اشتراك Xline لمدة سنة كاملة بتجربة مشاهدة متنوعة تجمع بين القنوات الرياضية والترفيهية ومكتبة واسعة من الأفلام والمسلسلات مع سهولة التفعيل والتجديد عبر SONIX.</p>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">⭐ مميزات اشتراك Xline (سنة كاملة)</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> أكثر من 10,000 قناة بجودة عالية (4K / FHD / HD / SD).</li>\n            <li><span class=\"num-badge\">2</span> مكتبة ضخمة تضم أكثر من 20,000 فيلم وفق بيانات الخدمة مع التحديث المستمر.</li>\n            <li><span class=\"num-badge\">3</span> أكثر من 7,000 مسلسل ضمن المكتبة مصنفة ومرتبة بدقة.</li>\n            <li><span class=\"num-badge\">4</span> أفلام ومسلسلات مترجمة مع تحديثات يومية مستمرة.</li>\n            <li><span class=\"num-badge\">5</span> إمكانية نقل الاشتراك إلى جهاز آخر عند تغيير جهازك وفق شروط الخدمة.</li>\n            <li><span class=\"num-badge\">6</span> ثبات تام واستقرار القنوات وفق سرعة الإنترنت ومصدر البث.</li>\n            <li><span class=\"num-badge\">7</span> سهولة الاشتراك والتفعيل الفوري عبر الواتساب.</li>\n            <li><span class=\"num-badge\">8</span> قنوات وباقات ترفيهية متنوعة وحصرية لكافة أفراد العائلة.</li>\n            <li><span class=\"num-badge\">9</span> أكثر من 5 مصادر احتياطية مخصصة للقنوات الرياضية لضمان عدم الانقطاع.</li>\n            <li><span class=\"num-badge\">10</span> توفر القنوات الرياضية بجودات مختلفة لتناسب كافة سرعات الإنترنت.</li>\n            <li><span class=\"num-badge\">11</span> أكثر من 3,000 مسلسل يعمل على مدار الساعة ضمن باقة قنوات المسلسلات.</li>\n            <li><span class=\"num-badge\">12</span> باقات متنوعة وكبيرة جداً من أفلام ومسلسلات وبرامج الأطفال.</li>\n            <li><span class=\"num-badge\">13</span> إمكانية تجديد الاشتراكات السابقة بكل سهولة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">📺 ماذا يضم اشتراك Xline؟</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> قنوات رياضية متنوعة تشمل الدوريات العالمية والبطولات القارية.</li>\n            <li><span class=\"num-badge\">2</span> قنوات ترفيهية وإخبارية ووثائقية متعددة.</li>\n            <li><span class=\"num-badge\">3</span> مكتبة كبيرة جداً من أحدث الأفلام العالمية والعربية.</li>\n            <li><span class=\"num-badge\">4</span> مسلسلات عربية وأجنبية مترجمة ومحدثة باستمرار.</li>\n            <li><span class=\"num-badge\">5</span> محتوى ترفيهي وتثقيفي متنوع للأطفال.</li>\n            <li><span class=\"num-badge\">6</span> باقات مسلسلات وبثوث حية متاحة على مدار الساعة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">📱 الأجهزة المتوافقة مع اشتراك Xline</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> شاشات وأجهزة أندرويد (Android TV, Xiaomi, Google TV).</li>\n            <li><span class=\"num-badge\">2</span> أجهزة الرسيفر التي تدعم تشغيل وسائط IPTV.</li>\n            <li><span class=\"num-badge\">3</span> شاشات LG Smart وشاشات Samsung Smart.</li>\n            <li><span class=\"num-badge\">4</span> أجهزة Apple (iPhone, iPad, Mac, Apple TV).</li>\n            <li><span class=\"num-badge\">5</span> أجهزة الكمبيوتر المحمول واللابتوب (Windows & Mac).</li>\n            <li><span class=\"num-badge\">6</span> أجهزة الألعاب PlayStation و Xbox عبر المتصفح أو التطبيقات المتوافقة.</li>\n        </ul>\n    </div>\n\n    <div class=\"xline-desc-section\">\n        <h3 class=\"xline-sec-title\">⚡ طريقة وخطوات استلام وتفعيل الاشتراك</h3>\n        <ul class=\"xline-numbered-list\">\n            <li><span class=\"num-badge\">1</span> اختر اشتراك Xline لمدة سنة كاملة وأتمم عملية الطلب.</li>\n            <li><span class=\"num-badge\">2</span> أرسل رسالة للمتجر عبر واتساب لتأكيد العملية.</li>\n            <li><span class=\"num-badge\">3</span> استلم بيانات الاشتراك وتفاصيل التفعيل فوراً (خلال دقائق معدودة).</li>\n            <li><span class=\"num-badge\">4</span> فعّل الاشتراك على جهازك المدعوم وابدأ المشاهدة فوراً مع الدعم الفني على مدار الساعة.</li>\n        </ul>\n    </div>\n</div>",
+      "menu_order": 16
+    }
+  ]
+}

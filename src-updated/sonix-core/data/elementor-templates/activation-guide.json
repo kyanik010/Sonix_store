@@ -1,0 +1,46 @@
+{
+  "title": "SONIX - دليل التفعيل",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "templates/template-fullwidth-elementor.php"
+  },
+  "content": [
+    {
+      "id": "58e071e",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "6e60a5b",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "80b1216",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-activation-guide",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

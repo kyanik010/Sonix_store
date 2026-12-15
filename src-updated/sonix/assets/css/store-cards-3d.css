@@ -1,0 +1,204 @@
+.creative-prod-card {
+        transform-style: preserve-3d;
+        overflow: visible !important;
+        transform: perspective(950px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0px)) scale3d(var(--sc, 1), var(--sc, 1), 1);
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.3s ease !important;
+        box-shadow:
+            0 2px 4px rgba(15, 23, 42, 0.04),
+            0 8px 18px -4px rgba(15, 23, 42, 0.09),
+            0 16px 32px -10px rgba(50, 58, 81, 0.11),
+            inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+        will-change: transform;
+    }
+
+    .creative-prod-card.is-3d-tilting {
+        transition: transform 0.08s linear, box-shadow 0.35s ease, border-color 0.25s ease !important;
+    }
+
+    /* Interactive Light Reflection (Glare) Overlay */
+    .card-3d-glare {
+        position: absolute;
+        inset: 0;
+        border-radius: 13px;
+        pointer-events: none;
+        z-index: 4;
+        opacity: 0;
+        transition: opacity 0.35s ease;
+        background: radial-gradient(
+            circle 220px at var(--gx, 50%) var(--gy, 50%),
+            rgba(255, 255, 255, 0.36) 0%,
+            rgba(255, 255, 255, 0.1) 42%,
+            transparent 72%
+        );
+        mix-blend-mode: soft-light;
+    }
+
+    /* Thumbnail 3D Layering & Shimmer */
+    .creative-prod-thumb {
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        transform: translateZ(var(--tz-img, 0px));
+        transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+
+    .creative-prod-thumb::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 55%;
+        height: 100%;
+        background: linear-gradient(
+            105deg,
+            transparent 0%,
+            rgba(255, 255, 255, 0.24) 50%,
+            transparent 100%
+        );
+        transform: translateX(-160%) skewX(-18deg);
+        transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        pointer-events: none;
+        z-index: 2;
+    }
+
+    .creative-badge-tag {
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    /* Card Body 3D Gradient & Depth */
+    .creative-prod-body {
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%) !important;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+        transform-style: preserve-3d;
+    }
+
+    .creative-prod-title {
+        transition: color 0.2s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+
+    .creative-prod-price-row {
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .prod-current-price {
+        text-shadow: 0 1px 2px rgba(123, 30, 30, 0.12);
+    }
+
+    /* Bottom Action Bar 3D Polish */
+    .leon-prod-bottom-bar {
+        background: linear-gradient(135deg, #323A51 0%, #23293B 100%) !important;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        border-radius: 0 0 12px 12px;
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .leon-buy-btn {
+        position: relative;
+        overflow: hidden;
+        transition: background 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease !important;
+    }
+
+    .leon-buy-btn::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+        transform: translateX(-100%);
+        transition: transform 0.45s ease;
+        pointer-events: none;
+    }
+
+    .leon-buy-btn:hover::after {
+        transform: translateX(100%);
+    }
+
+    .leon-buy-btn:active {
+        transform: scale(0.96) !important;
+    }
+
+    .leon-view-btn {
+        transition: background 0.25s ease, transform 0.15s ease !important;
+    }
+
+    .leon-view-btn:hover i {
+        transform: scale(1.15);
+        transition: transform 0.2s ease;
+    }
+
+    .leon-view-btn:active {
+        transform: scale(0.93) !important;
+    }
+
+    /* Desktop Pointer Hover 3D Elevation & Parallax */
+    @media (hover: hover) and (pointer: fine) {
+        .creative-prod-card:hover {
+            --ty: -6px;
+            --sc: 1.015;
+            border-color: rgba(50, 58, 81, 0.5) !important;
+            box-shadow:
+                0 4px 10px rgba(15, 23, 42, 0.06),
+                0 18px 36px -6px rgba(30, 41, 59, 0.2),
+                0 28px 54px -12px rgba(50, 58, 81, 0.18),
+                0 0 22px rgba(123, 30, 30, 0.1) !important;
+            z-index: 5;
+        }
+
+        .creative-prod-card:hover .card-3d-glare {
+            opacity: 1;
+        }
+
+        .creative-prod-card:hover .creative-prod-thumb {
+            --tz-img: 16px;
+            box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.24);
+        }
+
+        .creative-prod-card:hover .creative-prod-thumb::after {
+            transform: translateX(180%) skewX(-18deg);
+        }
+
+        .creative-prod-card:hover .creative-badge-tag {
+            transform: translateZ(24px);
+            box-shadow: 0 6px 14px rgba(225, 29, 72, 0.45);
+        }
+
+        .creative-prod-card:hover .creative-prod-title {
+            transform: translateZ(10px) translateY(-1px) !important;
+        }
+
+        .creative-prod-card:hover .creative-prod-price-row {
+            transform: translateZ(16px);
+        }
+
+        .creative-prod-card:hover .leon-prod-bottom-bar {
+            transform: translateZ(14px);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 18px rgba(15, 23, 42, 0.22);
+        }
+    }
+
+    /* Touch Devices: Crisp Resting 3D Depth + Tactile Press */
+    @media (hover: none), (pointer: coarse) {
+        .creative-prod-card:hover {
+            --ty: 0px;
+            --sc: 1;
+        }
+        .creative-prod-card:active {
+            transform: perspective(950px) scale3d(0.985, 0.985, 1) !important;
+        }
+    }
+
+    /* Accessibility: Respect Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+        .creative-prod-card,
+        .creative-prod-thumb,
+        .creative-prod-thumb::after,
+        .creative-prod-title,
+        .creative-prod-price-row,
+        .leon-prod-bottom-bar,
+        .card-3d-glare {
+            transition: none !important;
+            transform: none !important;
+        }
+        .card-3d-glare,
+        .creative-prod-thumb::after {
+            display: none !important;
+        }
+    }

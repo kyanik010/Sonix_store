@@ -1,0 +1,594 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   OFFERS PAGE - PROGRESSIVE DISCLOSURE ARCHITECTURE & DESIGN SYSTEM
+   ══════════════════════════════════════════════════════════════════════════ */
+:root {
+    --ink: #0F1B2D;
+    --brand: #7B1E1E;
+    --brand-dark: #601717;
+    --discount: #B82C2C;
+    --gold: #D97706;
+    --gold-soft: #FFF7E6;
+    --surface: #FFFFFF;
+    --page: #F8FAFC;
+    --border: #E2E8F0;
+    --border-hover: #CBD5E1;
+    --muted: #64748B;
+    --whatsapp: #25D366;
+    --whatsapp-hover: #20BA5A;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --radius-card: 16px;
+    --radius-control: 10px;
+}
+
+[data-theme="dark-luxury"] {
+    --ink: #F1F5F9;
+    --surface: #0F1B2D;
+    --page: #0B1320;
+    --border: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(255, 255, 255, 0.16);
+    --muted: #94A3B8;
+    --gold-soft: rgba(217, 119, 6, 0.12);
+}
+
+.offers-page {
+    background: var(--page);
+    color: var(--ink);
+    min-height: 80vh;
+    padding-bottom: 80px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ── 1. Hero & Header ── */
+.offers-hero {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+
+.offers-breadcrumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 14px;
+}
+.offers-breadcrumb a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.offers-breadcrumb a:hover {
+    color: var(--brand);
+}
+.offers-breadcrumb i {
+    font-size: 10px;
+    opacity: 0.6;
+}
+.offers-breadcrumb span {
+    color: var(--brand);
+    font-weight: 700;
+}
+
+.offers-hero h1 {
+    margin: 0 0 10px;
+    color: var(--ink);
+    font-family: 'The Year of Handicrafts', 'Cairo', sans-serif;
+    font-size: clamp(24px, 3.8vw, 36px);
+    font-weight: 900;
+    line-height: 1.3;
+}
+
+.offers-hero p {
+    max-width: 620px;
+    margin: 0 auto 18px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* Unified Coupon Banner */
+.offers-coupon-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 22px;
+    background: var(--gold-soft);
+    border: 1px solid rgba(217, 119, 6, 0.3);
+    border-radius: 999px;
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    box-shadow: 0 2px 10px rgba(217, 119, 6, 0.08);
+}
+.offers-coupon-banner i {
+    color: var(--gold);
+    font-size: 15px;
+}
+.coupon-copy-btn {
+    background: var(--brand);
+    color: #fff;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.coupon-copy-btn:hover {
+    background: var(--brand-dark);
+    transform: translateY(-1px);
+}
+
+/* ── 2. Device Selector Tabs ── */
+.device-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 1140px;
+    margin: 28px auto 32px;
+    padding: 0 20px;
+}
+
+.device-tab {
+    min-height: 42px;
+    padding: 8px 22px;
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.22s var(--ease);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+.device-tab i {
+    font-size: 14px;
+    opacity: 0.8;
+}
+.device-tab:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+    transform: translateY(-1px);
+}
+.device-tab.is-active {
+    border-color: var(--brand);
+    background: var(--brand);
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(123, 30, 30, 0.25);
+}
+.device-tab.is-active i {
+    color: #FFFFFF !important;
+    opacity: 1;
+}
+
+/* ── 3. Featured 3 Offers Section ── */
+.featured-offers-wrap {
+    max-width: 1140px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+}
+
+.section-header-badge {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+.section-header-badge h2 {
+    font-family: 'The Year of Handicrafts', 'Cairo', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--ink);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.section-header-badge h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: var(--brand);
+    border-radius: 4px;
+    display: inline-block;
+}
+.section-header-badge span {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ── 4. Unified Offer Card (Simplified & Focused) ── */
+.offer-card {
+    display: flex;
+    min-height: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: 0 4px 16px rgba(15, 27, 45, 0.05);
+    transition: transform 0.24s var(--ease),
+                box-shadow 0.24s var(--ease),
+                border-color 0.24s ease;
+    position: relative;
+}
+
+.offer-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(123, 30, 30, 0.35);
+    box-shadow: 0 12px 28px rgba(15, 27, 45, 0.1);
+}
+
+.offer-card-top-badges {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.offer-badge {
+    color: #FFFFFF;
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.2px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.offer-badge.badge-featured { background: var(--brand); }
+.offer-badge.badge-best-value { background: #059669; }
+.offer-badge.badge-lowest-price { background: #2563EB; }
+.offer-badge.badge-discount { background: var(--discount); }
+
+.offer-server-tag {
+    background: rgba(15, 27, 45, 0.8);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    color: #FFFFFF;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.offer-card-image-link {
+    display: block;
+    width: 100%;
+    height: 145px;
+    background: #0B1523;
+    overflow: hidden;
+    text-decoration: none;
+}
+.offer-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.32s var(--ease);
+}
+.offer-card:hover .offer-card-image {
+    transform: scale(1.05);
+}
+
+.offer-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px 16px;
+}
+
+.offer-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 700;
+}
+.offer-card-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+.offer-card-meta i {
+    color: var(--brand);
+}
+
+.offer-card-title {
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.5;
+    text-decoration: none;
+    min-height: 42px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    transition: color 0.2s;
+}
+.offer-card-title:hover {
+    color: var(--brand);
+}
+
+.offer-card-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.offer-price-box {
+    display: flex;
+    flex-direction: column;
+}
+.offer-price-old {
+    font-size: 11px;
+    color: var(--muted);
+    text-decoration: line-through;
+    font-weight: 600;
+}
+.offer-price-current {
+    color: var(--gold);
+    font-size: 19px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+.offer-price-current small {
+    font-size: 11.5px;
+    font-weight: 700;
+}
+.offer-price-saving {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--discount);
+}
+
+.offer-card-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: var(--radius-control);
+    background: var(--whatsapp);
+    color: #FFFFFF !important;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.25);
+    transition: all 0.22s var(--ease);
+}
+.offer-card-cta:hover {
+    background: var(--whatsapp-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35);
+}
+
+.offer-cart-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: var(--radius-control);
+    background: var(--brand);
+    color: #FFFFFF !important;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(123, 30, 30, 0.25);
+    transition: all 0.22s var(--ease);
+}
+.offer-cart-btn:hover {
+    background: var(--brand-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(123, 30, 30, 0.35);
+}
+
+.offer-card-details-link {
+    display: block;
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 4px;
+    transition: color 0.2s;
+}
+.offer-card-details-link:hover {
+    color: var(--brand);
+}
+
+/* ── 5. Progressive Disclosure Section (Browse by Server) ── */
+.server-explorer-wrap {
+    max-width: 1140px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+}
+
+.explorer-header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+.explorer-header h3 {
+    font-family: 'The Year of Handicrafts', 'Cairo', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--ink);
+    margin: 0 0 6px;
+}
+.explorer-header p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* Server Selector Pills */
+.server-tabs-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.server-pill {
+    padding: 8px 18px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.22s var(--ease);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.server-pill span {
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.06);
+    color: var(--muted);
+}
+.server-pill:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+}
+.server-pill.is-active {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #FFFFFF;
+}
+.server-pill.is-active span {
+    background: rgba(255,255,255,0.25);
+    color: #FFFFFF;
+}
+
+/* Server Panel Grid (reveals 3 durations) */
+.server-panel {
+    display: none;
+    animation: panelReveal 0.38s var(--ease) both;
+}
+.server-panel.is-open {
+    display: block;
+}
+
+@keyframes panelReveal {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.server-durations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ── 6. Empty State ── */
+.offers-empty-state {
+    display: none;
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--surface);
+    border: 1.5px dashed var(--border);
+    border-radius: var(--radius-card);
+    max-width: 580px;
+    margin: 20px auto;
+}
+.offers-empty-state i {
+    font-size: 38px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+.offers-empty-state h3 {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--ink);
+    margin: 0 0 6px;
+}
+.offers-empty-state p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* ── Responsive Breakpoints ── */
+@media (max-width: 900px) {
+    .featured-grid,
+    .server-durations-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .offers-hero {
+        padding-top: 28px;
+    }
+    .featured-grid,
+    .server-durations-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .offer-card-image-link {
+        height: 155px;
+    }
+    .device-tab {
+        padding: 6px 16px;
+        font-size: 12.5px;
+    }
+    .offers-coupon-banner {
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px 16px;
+        border-radius: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

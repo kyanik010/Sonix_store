@@ -1,0 +1,429 @@
+/* ═══════════════════════════════════════════════════════════════════
+   CONTACT US PAGE — LUXURY JAIB-ROUNDED REDESIGN (#050F37 BRAND)
+   ═══════════════════════════════════════════════════════════════════ */
+
+:root {
+    --contact-maroon:       #050F37;
+    --contact-maroon-light: #14285F;
+    --contact-maroon-dark:  #581313;
+    --contact-gold:         #F59E0B;
+    --contact-gold-light:   #FCD34D;
+    --contact-bg:           var(--bg-main);
+    --contact-card-bg:      var(--bg-card);
+    --contact-text-main:    var(--text-main);
+    --contact-text-muted:   var(--text-muted);
+    --contact-border:       var(--border);
+    --contact-input-bg:     var(--bg-input);
+}
+
+.contact-page-wrapper {
+    font-family: 'Readex Pro', 'The Year of Handicrafts', 'Cairo', sans-serif;
+    color: var(--contact-text-main);
+    padding: 20px 0 80px;
+}
+
+/* ── 1. Page Header ── */
+.contact-header {
+    text-align: center;
+    max-width: 780px;
+    margin: 10px auto 44px;
+    padding: 0 16px;
+}
+
+.contact-badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(5, 15, 55, 0.08);
+    border: 1px solid rgba(5, 15, 55, 0.22);
+    color: var(--contact-maroon);
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-size: 13.5px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+[data-theme="dark-luxury"] .contact-badge-pill,
+[data-theme="dark-premium"] .contact-badge-pill {
+    background: rgba(245, 158, 11, 0.12);
+    border-color: rgba(245, 158, 11, 0.3);
+    color: var(--contact-gold-light);
+}
+
+.contact-title {
+    font-size: clamp(28px, 4.2vw, 44px);
+    font-weight: 900;
+    color: var(--contact-text-main);
+    margin-bottom: 12px;
+    line-height: 1.25;
+}
+
+.contact-title span {
+    color: var(--contact-maroon);
+    display: inline-block;
+}
+[data-theme="dark-luxury"] .contact-title span,
+[data-theme="dark-premium"] .contact-title span {
+    color: var(--contact-gold);
+}
+
+.contact-subtitle {
+    font-size: clamp(15px, 2vw, 17px);
+    color: var(--contact-text-muted);
+    line-height: 1.8;
+    margin: 0 auto;
+    max-width: 640px;
+    font-weight: 400;
+}
+
+/* ── 2. Contact Channels Grid (3 Modern Cards) ── */
+.contact-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 48px;
+}
+
+@media (max-width: 992px) {
+    .contact-cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 40px;
+    }
+}
+
+.contact-channel-card {
+    background: var(--contact-card-bg);
+    border: 1.5px solid var(--contact-border);
+    border-radius: 26px;
+    padding: 32px 24px 26px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.03);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    overflow: hidden;
+}
+
+.contact-channel-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 15%; right: 15%;
+    height: 3px;
+    border-radius: 0 0 4px 4px;
+    background: linear-gradient(90deg, transparent, var(--contact-maroon), transparent);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.contact-channel-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(5, 15, 55, 0.35);
+    box-shadow: 0 16px 36px rgba(5, 15, 55, 0.08);
+}
+.contact-channel-card:hover::before {
+    opacity: 1;
+}
+
+.channel-icon-wrap {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.35s ease;
+}
+.contact-channel-card:hover .channel-icon-wrap {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+.icon-wrap-wa {
+    background: linear-gradient(135deg, #22C55E 0%, #15803D 100%);
+    color: #FFFFFF;
+    box-shadow: 0 6px 20px rgba(34, 197, 94, 0.35);
+}
+
+.icon-wrap-channel {
+    background: linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%);
+    color: #FFFFFF;
+    box-shadow: 0 6px 20px rgba(14, 165, 233, 0.35);
+}
+
+.icon-wrap-mail {
+    background: linear-gradient(135deg, #050F37 0%, #14285F 100%);
+    color: #FFFFFF;
+    box-shadow: 0 6px 20px rgba(5, 15, 55, 0.35);
+}
+
+.channel-status-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 11.5px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.status-tag-online {
+    background: rgba(34, 197, 94, 0.12);
+    color: #16A34A;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+.status-tag-channel {
+    background: rgba(14, 165, 233, 0.12);
+    color: #0284C7;
+    border: 1px solid rgba(14, 165, 233, 0.3);
+}
+.status-tag-mail {
+    background: rgba(5, 15, 55, 0.08);
+    color: var(--contact-maroon);
+    border: 1px solid rgba(5, 15, 55, 0.2);
+}
+
+.channel-title {
+    font-size: 18.5px;
+    font-weight: 900;
+    color: var(--contact-text-main);
+    margin-bottom: 6px;
+}
+
+.channel-desc {
+    font-size: 13.5px;
+    color: var(--contact-text-muted);
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.channel-contact-val {
+    font-size: 15px;
+    font-weight: 800;
+    direction: ltr;
+    margin-bottom: 20px;
+    color: var(--contact-text-main);
+    word-break: break-all;
+}
+
+.btn-channel-action {
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+    border: none;
+    margin-top: auto;
+}
+
+.btn-action-wa {
+    background: #22C55E;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(34, 197, 94, 0.3);
+}
+.btn-action-wa:hover {
+    background: #16A34A;
+    box-shadow: 0 8px 20px rgba(34, 197, 94, 0.45);
+    transform: translateY(-2px);
+    color: #FFFFFF !important;
+}
+
+.btn-action-channel {
+    background: #0284C7;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+}
+.btn-action-channel:hover {
+    background: #0369A1;
+    box-shadow: 0 8px 20px rgba(2, 132, 199, 0.45);
+    transform: translateY(-2px);
+    color: #FFFFFF !important;
+}
+
+.btn-action-mail {
+    background: linear-gradient(135deg, #050F37 0%, #14285F 100%);
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(5, 15, 55, 0.35);
+}
+.btn-action-mail:hover {
+    background: linear-gradient(135deg, #14285F 0%, #D4AF37 100%);
+    box-shadow: 0 8px 20px rgba(5, 15, 55, 0.5);
+    transform: translateY(-2px);
+    color: #FFFFFF !important;
+}
+
+/* ── 3. Modern Direct Message Form Box ── */
+.contact-form-card {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--contact-card-bg);
+    border: 1.5px solid var(--contact-border);
+    border-radius: 28px;
+    padding: 44px 38px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    position: relative;
+}
+
+@media (max-width: 768px) {
+    .contact-form-card {
+        padding: 30px 20px;
+        border-radius: 22px;
+    }
+}
+
+.contact-form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-form-header h2 {
+    font-size: clamp(22px, 3.2vw, 30px);
+    font-weight: 900;
+    color: var(--contact-text-main);
+    margin-bottom: 8px;
+}
+
+.contact-form-header p {
+    font-size: 14.5px;
+    color: var(--contact-text-muted);
+}
+
+.form-grid-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 640px) {
+    .form-grid-row {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-bottom: 14px;
+    }
+}
+
+.form-field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-field-group label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--contact-text-main);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-input-modern {
+    width: 100%;
+    height: 48px;
+    background: var(--contact-input-bg);
+    border: 1.5px solid var(--contact-border);
+    border-radius: 14px;
+    padding: 0 16px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--contact-text-main);
+    transition: all 0.25s ease;
+    box-sizing: border-box;
+}
+
+.form-input-modern:focus {
+    outline: none;
+    border-color: var(--contact-maroon);
+    box-shadow: 0 0 0 4px rgba(5, 15, 55, 0.12);
+}
+
+textarea.form-input-modern {
+    height: 130px;
+    padding: 14px 16px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.btn-form-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #050F37 0%, #14285F 100%);
+    color: #FFFFFF !important;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    border: 1.5px solid #050F37;
+    box-shadow: 0 8px 24px rgba(5, 15, 55, 0.35);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    margin-top: 10px;
+}
+
+.btn-form-submit:hover {
+    background: linear-gradient(135deg, #14285F 0%, #D4AF37 100%);
+    border-color: #D4AF37;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(5, 15, 55, 0.55);
+}
+
+/* ── 4. Quick Help Footer Link ── */
+.contact-quick-help {
+    text-align: center;
+    margin-top: 36px;
+    font-size: 14px;
+    color: var(--contact-text-muted);
+}
+
+.contact-quick-help a {
+    color: var(--contact-maroon);
+    font-weight: 800;
+    text-decoration: none;
+    margin-right: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+.contact-quick-help a:hover {
+    text-decoration: underline;
+}
+
+
+/* Telegram channel card */
+.icon-wrap-telegram {
+    background: linear-gradient(135deg, #229ED9 0%, #168AC2 100%);
+    color: #FFFFFF;
+    box-shadow: 0 6px 20px rgba(34, 158, 217, 0.3);
+}
+.status-tag-telegram {
+    background: rgba(34, 158, 217, 0.12);
+    color: #168AC2;
+    border: 1px solid rgba(34, 158, 217, 0.3);
+}
+.btn-action-telegram {
+    background: linear-gradient(135deg, #229ED9 0%, #168AC2 100%);
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(34, 158, 217, 0.28);
+    cursor: default;
+}
+.btn-action-telegram:hover {
+    color: #FFFFFF !important;
+    background: linear-gradient(135deg, #229ED9 0%, #168AC2 100%);
+}

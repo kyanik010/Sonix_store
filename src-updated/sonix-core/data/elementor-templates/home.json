@@ -1,0 +1,563 @@
+{
+  "title": "SONIX - الرئيسية",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "templates/template-fullwidth-elementor.php"
+  },
+  "content": [
+    {
+      "id": "f0f3ee1",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "a3ccf81",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "b3ac61c",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-hero-banner",
+              "settings": {
+                "hero_alt": "SONIX — عالم الترفيه بين يديك"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2111386",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "27537d6",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "e48e65c",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-marquee-bar",
+              "settings": {
+                "coupon_code": "IPTV10"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "255ca5c",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "529cb12",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "b2b5338",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-server-carousel-3d",
+              "settings": {
+                "title": "اختر اشتراكك المفضل"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb373cb",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "13730a3",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "1db3a56",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-server-products-grid",
+              "settings": {
+                "title": "اشتراكات نيو",
+                "subtitle": "الجودة عالية 4K حقيقي وثبات فائق",
+                "category_slug": "neo",
+                "custom_category_slug": "neo",
+                "limit": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "765bd4f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "f395993",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "1be99b3",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-server-products-grid",
+              "settings": {
+                "title": "اشتراكات فولتشر",
+                "subtitle": "ثبات فائق وجودة 4K على جميع الأجهزة",
+                "category_slug": "vulture",
+                "custom_category_slug": "vulture",
+                "limit": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dc4c12",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b82a95b",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "aa03bcd",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-server-products-grid",
+              "settings": {
+                "title": "اشتراك 4KLike",
+                "subtitle": "الباقة الاقتصادية ثبات فائق وجودة عالية",
+                "category_slug": "4klike",
+                "custom_category_slug": "4klike",
+                "limit": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5013368",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "efb75c2",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "dd60b2c",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-server-products-grid",
+              "settings": {
+                "title": "اشتراكات فالكون",
+                "subtitle": "ثبات فائق وجودة 4K على جميع الأجهزة",
+                "category_slug": "falcon",
+                "custom_category_slug": "falcon",
+                "limit": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fce5219",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "be6c5f3",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "1f8a2cb",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-server-products-grid",
+              "settings": {
+                "title": "اشتراك Xline",
+                "subtitle": "ثبات فائق وجودة 4K على جميع الأجهزة",
+                "category_slug": "xline",
+                "custom_category_slug": "xline",
+                "limit": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snxadd1",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "snxaddcol",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "snxaddw1",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-addons-section",
+              "settings": {
+                "section_title": "3 إضافات مستحيل تتخلى عنها",
+                "section_desc": "اختر الإضافة المناسبة لك واستمتع بتجربة SONIX المتكاملة",
+                "app_title": "تطبيق SONIX",
+                "app_btn_text": "اكتشف التطبيق",
+                "host_product_id": 172,
+                "audio_product_id": 173,
+                "card_cta_text": "إتمام الطلب"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02b9154",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "e8bfc9e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "79ca3d2",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-how-to-buy",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c7f4bf",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b11ff14",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "50401b1",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-stats-strip",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d8be1d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "fcf7154",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "d665524",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-coverflow-showcase",
+              "settings": {
+                "source": "latest",
+                "count": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b086bb3",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b4b533a",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "8218c50",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-testimonials",
+              "settings": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dffe4f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "885fba8",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "8d891c9",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-faq-accordion",
+              "settings": {
+                "display_style": "home"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

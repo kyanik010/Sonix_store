@@ -1,0 +1,139 @@
+/* SONIX IPTV - Scoped Elementor Page Styles (Zero Global Theme Conflict) */
+.sonix-wp-section {
+  direction: rtl;
+  font-family: 'Tajawal', 'Cairo', system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+}
+
+.sonix-wp-section *,
+.sonix-wp-section *::before,
+.sonix-wp-section *::after {
+  box-sizing: border-box;
+}
+
+.sonix-wp-section .elementor-heading-title {
+  font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+}
+
+.sonix-wp-hero-section,
+.sonix-wp-closing-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.sonix-wp-hero-section::before,
+.sonix-wp-closing-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0B1B3A 0%, #C80815 35%, #E6BA4E 65%, #0B1B3A 100%);
+  z-index: 3;
+}
+
+/* Official Logo Plaque on Dark Sections */
+.sonix-wp-logo-plaque img {
+  background: linear-gradient(135deg, #F8FAFC 0%, #D9E1EC 55%, #CBD5E1 100%);
+  padding: 10px 18px;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
+  width: 200px !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  object-fit: contain !important;
+}
+
+/* Feature Cards */
+.sonix-wp-feature-card {
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.sonix-wp-feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(11, 27, 58, 0.08) !important;
+  border-color: rgba(200, 8, 21, 0.35) !important;
+}
+
+/* Strictly Uncropped 4:5 Posters with Zero Layout Shift (CLS = 0) */
+.sonix-wp-poster-card {
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.24s ease;
+}
+
+.sonix-wp-poster-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(11, 27, 58, 0.14) !important;
+}
+
+.sonix-wp-poster-card .elementor-widget-image img,
+.sonix-wp-spotlight-img .elementor-widget-image img,
+.sonix-wp-hero-poster .elementor-widget-image img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 4 / 5;
+  object-fit: contain !important;
+  border-radius: 14px;
+  display: block;
+  background-color: #0E172E;
+}
+
+.sonix-wp-poster-card.sonix-is-hidden {
+  display: none !important;
+}
+
+body.elementor-editor-active .sonix-wp-poster-card.sonix-is-hidden {
+  display: flex !important;
+}
+
+/* Scoped Filter Bar */
+.sonix-wp-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  max-width: 920px;
+  margin: 0 auto 24px auto;
+  direction: rtl;
+}
+
+.sonix-wp-filter-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #475569;
+  font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 9px 16px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.sonix-wp-filter-btn:hover {
+  background: #F1F5F9;
+  color: #0B1B3A;
+}
+
+.sonix-wp-filter-btn.is-active {
+  background: #0B1B3A;
+  color: #FFFFFF;
+}
+
+@media (max-width: 767px) {
+  .sonix-wp-filter-bar {
+    gap: 6px;
+    padding: 6px;
+  }
+  .sonix-wp-filter-btn {
+    font-size: 12px;
+    padding: 7px 11px;
+  }
+}

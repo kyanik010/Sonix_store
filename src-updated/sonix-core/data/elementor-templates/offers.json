@@ -1,0 +1,49 @@
+{
+  "title": "SONIX - العروض والخصومات",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "templates/template-fullwidth-elementor.php"
+  },
+  "content": [
+    {
+      "id": "7d8e31c",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "437b92f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "e8f2dda",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "sonix-offers-tabs",
+              "settings": {
+                "show_wc_coupons": "yes",
+                "show_wc_sales": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
