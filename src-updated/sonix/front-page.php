@@ -12,18 +12,75 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 get_header();
 
-$front_page_id    = (int) get_queried_object_id();
-$elementor_active = $front_page_id > 0
-	&& 'builder' === get_post_meta( $front_page_id, '_elementor_edit_mode', true )
-	&& '' !== trim( (string) get_post_meta( $front_page_id, '_elementor_data', true ) );
+$front_page_id     = (int) get_queried_object_id();
+$el_edit_mode      = $front_page_id > 0 ? (string) get_post_meta( $front_page_id, '_elementor_edit_mode', true ) : '';
+$el_raw_data       = $front_page_id > 0 ? get_post_meta( $front_page_id, '_elementor_data', true ) : '';
+$elementor_active  = ( $front_page_id > 0 && 'builder' === $el_edit_mode && '' !== trim( (string) $el_raw_data ) );
+$el_has_empty_trap = false;
 
 if ( $elementor_active && have_posts() ) :
-	while ( have_posts() ) :
-		the_post();
-		the_content();
-	endwhile;
-	get_footer();
-	return;
+	$el_decoded = is_string( $el_raw_data ) ? json_decode( $el_raw_data, true ) : ( is_array( $el_raw_data ) ? $el_raw_data : array() );
+	$el_stats   = array(
+		'empty_columns'   => 0,
+		'total_widgets'   => 0,
+		'sonix_widgets'   => 0,
+		'product_widgets' => 0,
+	);
+	if ( is_array( $el_decoded ) && ! empty( $el_decoded ) ) {
+		$walk_el = function ( $nodes ) use ( &$walk_el, &$el_stats ) {
+			foreach ( $nodes as $node ) {
+				if ( ! is_array( $node ) ) {
+					continue;
+				}
+				$type = isset( $node['elType'] ) ? (string) $node['elType'] : '';
+				if ( 'column' === $type && empty( $node['elements'] ) ) {
+					++$el_stats['empty_columns'];
+				} elseif ( 'widget' === $type ) {
+					++$el_stats['total_widgets'];
+					$wtype = isset( $node['widgetType'] ) ? (string) $node['widgetType'] : '';
+					if ( 0 === strpos( $wtype, 'sonix-' ) ) {
+						++$el_stats['sonix_widgets'];
+					}
+					if ( in_array( $wtype, array( 'sonix-server-products-grid', 'woocommerce-products', 'products', 'wc-archive-products' ), true ) ) {
+						++$el_stats['product_widgets'];
+					}
+				}
+				if ( ! empty( $node['elements'] ) && is_array( $node['elements'] ) ) {
+					$walk_el( $node['elements'] );
+				}
+			}
+		};
+		$walk_el( $el_decoded );
+	}
+
+	$el_has_empty_trap = (
+		0 === $el_stats['total_widgets']
+		|| ( $el_stats['empty_columns'] >= 3 && 0 === $el_stats['sonix_widgets'] && 0 === $el_stats['product_widgets'] )
+	);
+
+	if ( ! $el_has_empty_trap ) {
+		ob_start();
+		while ( have_posts() ) :
+			the_post();
+			the_content();
+		endwhile;
+		$el_rendered = (string) ob_get_clean();
+
+		$has_storefront_markup = (
+			false !== strpos( $el_rendered, 'creative-prod-card' )
+			|| false !== strpos( $el_rendered, 'server-showcase-section' )
+			|| false !== strpos( $el_rendered, 'osma-server-section' )
+			|| false !== strpos( $el_rendered, 'sonix-notice' )
+		);
+		$is_editor_mode = ( class_exists( '\Elementor\Plugin' ) && \Elementor\Plugin::$instance && \Elementor\Plugin::$instance->editor && \Elementor\Plugin::$instance->editor->is_edit_mode() );
+
+		if ( $is_editor_mode || $has_storefront_markup || ( $el_stats['total_widgets'] > 0 && $el_stats['empty_columns'] < 2 && '' !== trim( wp_strip_all_tags( $el_rendered ) ) ) ) {
+			echo $el_rendered; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			get_footer();
+			return;
+		}
+		$el_has_empty_trap = true;
+	}
 endif;
 
 $hero_image = get_theme_mod( 'sonix_hero_image', SONIX_THEME_URI . '/assets/images/brands/sonix-hero.png' );
@@ -49,7 +106,7 @@ if ( empty( $carousel_servers ) && ! empty( $fallback_servers ) ) {
 	<?php get_template_part( 'template-parts/marquee' ); ?>
 </div>
 <?php
-if ( have_posts() ) :
+if ( ! $elementor_active && ! $el_has_empty_trap && have_posts() ) :
     while ( have_posts() ) :
         the_post();
         $raw_content = trim( get_the_content() );

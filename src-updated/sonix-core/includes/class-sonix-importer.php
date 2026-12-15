@@ -23,6 +23,7 @@ class SONIX_Setup_Importer {
 	private function __construct() {
 		add_action( 'admin_menu', array( $this, 'add_admin_menu' ) );
 		add_action( 'admin_post_sonix_run_import', array( $this, 'handle_import_request' ) );
+		add_action( 'admin_post_sonix_repair_homepage', array( $this, 'handle_repair_homepage' ) );
 		add_action( 'admin_notices', array( $this, 'maybe_show_setup_notice' ) );
 	}
 
@@ -33,10 +34,22 @@ class SONIX_Setup_Importer {
 		if ( isset( $_GET['page'] ) && 'sonix-setup' === $_GET['page'] ) {
 			return;
 		}
+		$setup_url   = admin_url( 'admin.php?page=sonix-setup' );
+		$front_state = self::inspect_front_page_elementor_state();
 		if ( get_option( 'sonix_import_completed' ) ) {
+			if ( in_array( $front_state['status'], array( 'empty_shells', 'missing_products' ), true ) ) {
+				?>
+				<div class="notice notice-warning is-dismissible" dir="rtl" style="padding:14px 18px; border-right:4px solid #d97706;">
+					<p style="font-size:14px; margin:0 0 8px;">
+						<strong>تنبيه SONIX STORE:</strong>
+						الصفحة الرئيسية الحالية تحتوي على <?php echo esc_html( $front_state['empty_columns_count'] ); ?> قسماً/عموداً فارغاً أو لا تحتوي على عنصر شبكة منتجات WooCommerce (<code>sonix-server-products-grid</code>).
+					</p>
+					<a href="<?php echo esc_url( $setup_url ); ?>" class="button button-primary">إصلاح أقسام الصفحة الرئيسية الآن (دون المساس بالمنتجات أو الأسعار)</a>
+				</div>
+				<?php
+			}
 			return;
 		}
-		$setup_url = admin_url( 'admin.php?page=sonix-setup' );
 		?>
 		<div class="notice notice-info is-dismissible" dir="rtl" style="padding:14px 18px; border-right:4px solid #c0392b;">
 			<p style="font-size:14px; margin:0 0 8px;">
@@ -199,6 +212,234 @@ class SONIX_Setup_Importer {
 		return null;
 	}
 
+	/**
+	 * Inspect the actual Elementor JSON structure of the active front page (or home page)
+	 * so admin diagnostics never falsely report empty section shells as ready.
+	 *
+	 * @param int $page_id Optional explicit page ID.
+	 * @return array
+	 */
+	public static function inspect_front_page_elementor_state( $page_id = 0 ) {
+		$front_id = (int) $page_id;
+		if ( $front_id <= 0 && 'page' === get_option( 'show_on_front' ) ) {
+			$front_id = (int) get_option( 'page_on_front' );
+		}
+		if ( $front_id <= 0 ) {
+			$home_page = get_page_by_path( 'home' );
+			if ( $home_page && 'trash' !== $home_page->post_status ) {
+				$front_id = (int) $home_page->ID;
+			}
+		}
+
+		$result = array(
+			'page_id'                => $front_id,
+			'edit_mode'              => '',
+			'page_template'          => '',
+			'sections_count'         => 0,
+			'columns_count'          => 0,
+			'empty_columns_count'    => 0,
+			'widgets_count'          => 0,
+			'sonix_widgets_count'    => 0,
+			'product_grid_count'     => 0,
+			'addons_widget_count'    => 0,
+			'has_legacy_html_addons' => false,
+			'status'                 => 'missing',
+		);
+
+		if ( $front_id <= 0 ) {
+			return $result;
+		}
+
+		$result['edit_mode']     = (string) get_post_meta( $front_id, '_elementor_edit_mode', true );
+		$result['page_template'] = (string) get_post_meta( $front_id, '_wp_page_template', true );
+
+		$raw_data = get_post_meta( $front_id, '_elementor_data', true );
+		if ( is_string( $raw_data ) ) {
+			$decoded = json_decode( $raw_data, true );
+		} elseif ( is_array( $raw_data ) ) {
+			$decoded = $raw_data;
+		} else {
+			$decoded = array();
+		}
+
+		if ( ! is_array( $decoded ) || empty( $decoded ) ) {
+			return $result;
+		}
+
+		$result['sections_count'] = count( $decoded );
+
+		$walk = function ( $nodes ) use ( &$walk, &$result ) {
+			if ( ! is_array( $nodes ) ) {
+				return;
+			}
+			foreach ( $nodes as $node ) {
+				if ( ! is_array( $node ) ) {
+					continue;
+				}
+				$el_type = isset( $node['elType'] ) ? (string) $node['elType'] : '';
+				if ( 'column' === $el_type ) {
+					++$result['columns_count'];
+					if ( empty( $node['elements'] ) || ! is_array( $node['elements'] ) ) {
+						++$result['empty_columns_count'];
+					}
+				} elseif ( 'widget' === $el_type ) {
+					++$result['widgets_count'];
+					$wtype = isset( $node['widgetType'] ) ? (string) $node['widgetType'] : '';
+					if ( 0 === strpos( $wtype, 'sonix-' ) ) {
+						++$result['sonix_widgets_count'];
+					}
+					if ( 'sonix-server-products-grid' === $wtype ) {
+						++$result['product_grid_count'];
+					} elseif ( 'sonix-addons-section' === $wtype ) {
+						++$result['addons_widget_count'];
+					} elseif ( 'html' === $wtype && ! empty( $node['settings']['html'] ) ) {
+						$html_snippet = (string) $node['settings']['html'];
+						if ( false !== strpos( $html_snippet, '3 إضافات' ) || false !== strpos( $html_snippet, 'sonix-addons' ) ) {
+							$result['has_legacy_html_addons'] = true;
+						}
+					}
+				}
+				if ( ! empty( $node['elements'] ) && is_array( $node['elements'] ) ) {
+					$walk( $node['elements'] );
+				}
+			}
+		};
+
+		$walk( $decoded );
+
+		if ( $result['product_grid_count'] > 0 && $result['sonix_widgets_count'] > 0 ) {
+			$result['status'] = 'ready';
+		} elseif ( $result['sections_count'] > 0 && 0 === $result['sonix_widgets_count'] && ( 0 === $result['widgets_count'] || $result['empty_columns_count'] >= 3 ) ) {
+			$result['status'] = 'empty_shells';
+		} elseif ( $result['sections_count'] > 0 && 0 === $result['product_grid_count'] ) {
+			$result['status'] = 'missing_products';
+		}
+
+		return $result;
+	}
+
+	/**
+	 * Apply home.json Elementor layout onto a specific page safely (backs up previous _elementor_data first
+	 * and NEVER modifies WooCommerce products, prices, names, or categories).
+	 *
+	 * @param int  $page_id         Target page ID.
+	 * @param bool $backup_existing Whether to save a meta snapshot before updating.
+	 * @return bool
+	 */
+	private function apply_home_template_to_page( $page_id, $backup_existing = true ) {
+		$page_id = (int) $page_id;
+		if ( $page_id <= 0 ) {
+			return false;
+		}
+		$tpl_path = SONIX_CORE_PATH . 'data/elementor-templates/home.json';
+		if ( ! file_exists( $tpl_path ) ) {
+			$this->import_warnings[] = __( 'ملف قالب Elementor مفقود: home.json', 'sonix-core' );
+			return false;
+		}
+		$tpl_json = json_decode( file_get_contents( $tpl_path ), true );
+		if ( empty( $tpl_json['content'] ) || ! is_array( $tpl_json['content'] ) ) {
+			$this->import_warnings[] = __( 'قالب Elementor فارغ أو غير صالح: home.json', 'sonix-core' );
+			return false;
+		}
+
+		if ( $backup_existing ) {
+			$prev_data = get_post_meta( $page_id, '_elementor_data', true );
+			if ( ! empty( $prev_data ) ) {
+				update_post_meta(
+					$page_id,
+					'_sonix_pre_repair_elementor_backup',
+					array(
+						'saved_at'      => gmdate( 'c' ),
+						'page_template' => (string) get_post_meta( $page_id, '_wp_page_template', true ),
+						'edit_mode'     => (string) get_post_meta( $page_id, '_elementor_edit_mode', true ),
+						'data'          => $prev_data,
+					)
+				);
+			}
+		}
+
+		$el_version = defined( 'ELEMENTOR_VERSION' ) ? ELEMENTOR_VERSION : '';
+		$el_json    = wp_json_encode( $tpl_json['content'], JSON_UNESCAPED_UNICODE );
+
+		update_post_meta( $page_id, '_wp_page_template', 'templates/template-fullwidth-elementor.php' );
+		update_post_meta( $page_id, '_elementor_edit_mode', 'builder' );
+		update_post_meta( $page_id, '_elementor_template_type', 'wp-page' );
+		if ( '' !== $el_version ) {
+			update_post_meta( $page_id, '_elementor_version', $el_version );
+		}
+		update_post_meta( $page_id, '_elementor_data', wp_slash( $el_json ) );
+		delete_post_meta( $page_id, '_elementor_css' );
+
+		if ( class_exists( '\Elementor\Plugin' ) && \Elementor\Plugin::$instance && \Elementor\Plugin::$instance->files_manager ) {
+			\Elementor\Plugin::$instance->files_manager->clear_cache();
+		}
+
+		return true;
+	}
+
+	/**
+	 * Dedicated non-destructive homepage Elementor layout repair action.
+	 * Restores the 14-section home.json structure (products grids + add-ons + hero + carousel)
+	 * while leaving all WooCommerce products, prices, descriptions, images, and coupons untouched.
+	 */
+	public function handle_repair_homepage() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die( esc_html__( 'غير مصرح لك بهذا الإجراء.', 'sonix-core' ) );
+		}
+		check_admin_referer( 'sonix_repair_homepage_action', 'sonix_repair_homepage_nonce' );
+
+		$this->import_warnings = array();
+		$existing_home         = $this->find_existing_store_page( 'home', 'الرئيسية' );
+		$home_id               = $existing_home ? (int) $existing_home->ID : 0;
+
+		if ( $home_id <= 0 ) {
+			$created = wp_insert_post(
+				array(
+					'post_title'   => 'الرئيسية',
+					'post_name'    => 'home',
+					'post_type'    => 'page',
+					'post_status'  => 'publish',
+					'post_content' => '',
+				)
+			);
+			if ( ! is_wp_error( $created ) && $created > 0 ) {
+				$home_id = (int) $created;
+			}
+		}
+
+		$repaired = false;
+		if ( $home_id > 0 ) {
+			if ( 'publish' !== get_post_status( $home_id ) ) {
+				wp_update_post(
+					array(
+						'ID'          => $home_id,
+						'post_status' => 'publish',
+					)
+				);
+			}
+			$repaired = $this->apply_home_template_to_page( $home_id, true );
+			if ( $repaired ) {
+				update_option( 'show_on_front', 'page' );
+				update_option( 'page_on_front', $home_id );
+			}
+		}
+
+		if ( ! empty( $this->import_warnings ) ) {
+			set_transient( 'sonix_import_warnings_' . get_current_user_id(), array_values( array_unique( $this->import_warnings ) ), 120 );
+		}
+
+		wp_safe_redirect(
+			add_query_arg(
+				array(
+					'page'           => 'sonix-setup',
+					'sonix_repaired' => $repaired ? '1' : '0',
+				),
+				admin_url( 'admin.php' )
+			)
+		);
+		exit;
+	}
+
 	public function handle_import_request() {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			wp_die( esc_html__( 'غير مصرح لك بهذا الإجراء.', 'sonix-core' ) );
@@ -293,8 +534,18 @@ class SONIX_Setup_Importer {
 			$existing_page = $this->find_existing_store_page( $slug, $pcfg['title'] );
 
 			if ( $existing_page && ! $overwrite_mode ) {
-				// Non-destructive: preserve existing page title, slug, template, and saved Elementor content completely.
+				// Non-destructive: preserve existing Elementor pages that actually contain widgets.
+				// Only auto-repair 'home' in Safe Mode if it is an empty/broken shell with 0 SONIX/product widgets.
 				$created_page_ids[ $slug ] = (int) $existing_page->ID;
+				if ( 'home' === $slug ) {
+					$home_state = self::inspect_front_page_elementor_state( $existing_page->ID );
+					if ( in_array( $home_state['status'], array( 'missing', 'empty_shells' ), true ) ) {
+						if ( $this->apply_home_template_to_page( $existing_page->ID, true ) ) {
+							++$summary['pages'];
+							continue;
+						}
+					}
+				}
 				++$summary['pages_skipped'];
 				continue;
 			}
@@ -568,15 +819,27 @@ class SONIX_Setup_Importer {
 			delete_transient( 'sonix_import_warnings_' . get_current_user_id() );
 		}
 
-		$front_id      = ( 'page' === get_option( 'show_on_front' ) ) ? (int) get_option( 'page_on_front' ) : 0;
-		$front_el_data = $front_id ? get_post_meta( $front_id, '_elementor_data', true ) : '';
-		$front_ready   = $front_id > 0 && ! empty( $front_el_data ) && '[]' !== trim( (string) $front_el_data );
+		$front_state   = self::inspect_front_page_elementor_state();
+		$front_id      = (int) $front_state['page_id'];
+		$front_ready   = ( 'ready' === $front_state['status'] );
+		$repaired      = isset( $_GET['sonix_repaired'] ) ? sanitize_text_field( wp_unslash( $_GET['sonix_repaired'] ) ) : '';
 		$prod_counts   = wp_count_posts( 'product' );
 		$prod_pub      = isset( $prod_counts->publish ) ? (int) $prod_counts->publish : 0;
 		?>
 		<div class="wrap" dir="rtl" style="max-width:860px; margin-top:24px;">
 			<h1><span class="dashicons dashicons-store" style="margin-top:4px;"></span> تجهيز واستيراد متجر SONIX</h1>
 			<p style="font-size:14px;">أداة الاستيراد التلقائي تنشئ التصنيفات والمنتجات وكوبون <code>IPTV10</code> وصفحات Elementor الناقصة فقط بشكل آمن وغير تدميري، مع الحفاظ التام على تعديلاتك اليدوية الحالية.</p>
+
+			<?php if ( '1' === $repaired ) : ?>
+				<div class="notice notice-success is-dismissible" style="padding:14px;">
+					<strong>تمت استعادة أقسام الصفحة الرئيسية (<code>home.json</code>) بنجاح!</strong>
+					تم تثبيت القالب <code>templates/template-fullwidth-elementor.php</code> وربط شبكات المنتجات الـ 5 وقسم الإضافات، مع الحفاظ الكامل على جميع المنتجات الـ <?php echo esc_html( $prod_pub ); ?> وأسعارها وبياناتها دون أي تغيير.
+				</div>
+			<?php elseif ( '0' === $repaired ) : ?>
+				<div class="notice notice-error is-dismissible" style="padding:14px;">
+					<strong>تعذر إصلاح الصفحة الرئيسية:</strong> تحقق من وجود ملف <code>home.json</code> وصلاحيات الكتابة.
+				</div>
+			<?php endif; ?>
 
 			<?php if ( 'confirm_required' === $error_code ) : ?>
 				<div class="notice notice-error is-dismissible" style="padding:14px;">
@@ -592,7 +855,7 @@ class SONIX_Setup_Importer {
 					<?php echo esc_html( isset( $_GET['cats'] ) ? (int) $_GET['cats'] : 0 ); ?> تصنيف جديد،
 					<?php echo esc_html( isset( $_GET['prods'] ) ? (int) $_GET['prods'] : 0 ); ?> منتج جديد،
 					<?php echo esc_html( isset( $_GET['coupons'] ) ? (int) $_GET['coupons'] : 0 ); ?> كوبون،
-					<?php echo esc_html( isset( $_GET['pages'] ) ? (int) $_GET['pages'] : 0 ); ?> صفحة جديدة.
+					<?php echo esc_html( isset( $_GET['pages'] ) ? (int) $_GET['pages'] : 0 ); ?> صفحة جديدة أو مُصلحة.
 					<br>
 					<strong>تم الحفاظ دون تعديل على:</strong>
 					<?php echo esc_html( isset( $_GET['prods_skip'] ) ? (int) $_GET['prods_skip'] : 0 ); ?> منتج موجود مسبقاً،
@@ -631,9 +894,42 @@ class SONIX_Setup_Importer {
 					</li>
 					<li>
 						<strong>الصفحة الرئيسية (Elementor):</strong>
-						<?php echo $front_ready ? '<span style="color:#059669;font-weight:bold;">✓ جاهزة وممتلئة بالأقسام</span>' : '<span style="color:#d97706;font-weight:bold;">لم يتم استيرادها بعد — اضغط زر الاستيراد بالأسفل</span>'; ?>
+						<?php if ( 'ready' === $front_state['status'] ) : ?>
+							<span style="color:#059669;font-weight:bold;">
+								✓ جاهزة وممتلئة بالأقسام
+								(<?php echo esc_html( $front_state['sections_count'] ); ?> قسم —
+								<?php echo esc_html( $front_state['product_grid_count'] ); ?> شبكات منتجات —
+								<?php echo esc_html( $front_state['sonix_widgets_count'] ); ?> عنصر SONIX)
+							</span>
+						<?php elseif ( 'empty_shells' === $front_state['status'] ) : ?>
+							<span style="color:#dc2626;font-weight:bold;">
+								⚠️ الصفحة الرئيسية (#<?php echo esc_html( $front_id ); ?>) تحتوي على <?php echo esc_html( $front_state['empty_columns_count'] ); ?> عموداً فارغاً و 0 شبكة منتجات — القالب الحالي: <code><?php echo esc_html( $front_state['page_template'] ?: 'افتراضي' ); ?></code>
+							</span>
+						<?php elseif ( 'missing_products' === $front_state['status'] ) : ?>
+							<span style="color:#d97706;font-weight:bold;">
+								⚠️ الصفحة الرئيسية (#<?php echo esc_html( $front_id ); ?>) لا تحتوي على عنصر شبكة منتجات WooCommerce (<code>sonix-server-products-grid</code>)
+							</span>
+						<?php else : ?>
+							<span style="color:#d97706;font-weight:bold;">لم يتم استيرادها بعد — اضغط زر الاستيراد بالأسفل</span>
+						<?php endif; ?>
 					</li>
 				</ul>
+
+				<?php if ( 'ready' !== $front_state['status'] ) : ?>
+					<div style="background:#fffbeb; border:1px solid #f59e0b; border-radius:6px; padding:14px 16px; margin:16px 0;">
+						<p style="margin:0 0 10px; font-size:13.5px; color:#92400e;">
+							<strong>إصلاح سريع وآمن لظهور المنتجات في الرئيسية:</strong>
+							يقوم هذا الزر بتحميل تصميم <code>home.json</code> (جميع الأقسام الـ 14 + شبكات المنتجات الـ 5 + قسم 3 إضافات) على الصفحة الرئيسية فقط، مع حفظ نسخة احتياطية من <code>_elementor_data</code> السابق و<strong>دون لمس أي منتج أو سعر أو تصنيف في WooCommerce</strong>.
+						</p>
+						<form method="POST" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+							<input type="hidden" name="action" value="sonix_repair_homepage">
+							<?php wp_nonce_field( 'sonix_repair_homepage_action', 'sonix_repair_homepage_nonce' ); ?>
+							<button type="submit" class="button button-primary button-hero" <?php echo ! $has_elementor ? 'disabled' : ''; ?>>
+								إصلاح واستعادة أقسام الصفحة الرئيسية فقط (دون المساس بالمنتجات)
+							</button>
+						</form>
+					</div>
+				<?php endif; ?>
 
 				<form method="POST" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" style="margin-top:16px;">
 					<input type="hidden" name="action" value="sonix_run_import">
@@ -645,12 +941,22 @@ class SONIX_Setup_Importer {
 						</button>
 						<a href="<?php echo esc_url( admin_url( 'admin.php?page=sonix-settings' ) ); ?>" class="button button-secondary button-hero">إعدادات المتجر والواتساب</a>
 						<a href="<?php echo esc_url( admin_url( 'admin.php?page=sonix-addons' ) ); ?>" class="button button-secondary button-hero">إدارة الإضافات وتطبيق SONIX</a>
-						<?php if ( $front_ready ) : ?>
+						<?php if ( $front_id > 0 ) : ?>
 							<a href="<?php echo esc_url( home_url( '/' ) ); ?>" target="_blank" class="button button-secondary button-hero">معاينة المتجر الآن</a>
 							<a href="<?php echo esc_url( admin_url( 'post.php?post=' . $front_id . '&action=elementor' ) ); ?>" class="button button-secondary button-hero">تحرير الرئيسية بـ Elementor</a>
 						<?php endif; ?>
 					</div>
 				</form>
+
+				<?php if ( 'ready' === $front_state['status'] ) : ?>
+					<form method="POST" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" style="margin-top:12px;">
+						<input type="hidden" name="action" value="sonix_repair_homepage">
+						<?php wp_nonce_field( 'sonix_repair_homepage_action', 'sonix_repair_homepage_nonce' ); ?>
+						<button type="submit" class="button button-secondary" <?php echo ! $has_elementor ? 'disabled' : ''; ?>>
+							إعادة مزامنة تخطيط الصفحة الرئيسية من home.json فقط (بدون مساس بالمنتجات)
+						</button>
+					</form>
+				<?php endif; ?>
 
 				<hr style="margin:24px 0;">
 

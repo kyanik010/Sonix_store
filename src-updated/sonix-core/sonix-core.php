@@ -184,21 +184,65 @@ function sonix_core_register_assets() {
 	}
 
 	if ( ! wp_script_is( 'sonix-home-js', 'registered' ) ) {
-		wp_register_script( 'sonix-home-js', $theme_uri . '/assets/js/home.js', array(), SONIX_CORE_VERSION, true );
+		if ( wp_script_is( 'sonix-home', 'registered' ) ) {
+			wp_register_script( 'sonix-home-js', false, array( 'sonix-home' ), SONIX_CORE_VERSION, true );
+		} else {
+			wp_register_script( 'sonix-home-js', $theme_uri . '/assets/js/home.js', array(), SONIX_CORE_VERSION, true );
+		}
 	}
 	if ( ! wp_script_is( 'sonix-offers-js', 'registered' ) ) {
-		wp_register_script( 'sonix-offers-js', $theme_uri . '/assets/js/offers.js', array(), SONIX_CORE_VERSION, true );
+		if ( wp_script_is( 'sonix-offers', 'registered' ) ) {
+			wp_register_script( 'sonix-offers-js', false, array( 'sonix-offers' ), SONIX_CORE_VERSION, true );
+		} else {
+			wp_register_script( 'sonix-offers-js', $theme_uri . '/assets/js/offers.js', array(), SONIX_CORE_VERSION, true );
+		}
 	}
 	if ( ! wp_script_is( 'sonix-store-ui', 'registered' ) ) {
-		wp_register_script( 'sonix-store-ui', $theme_uri . '/assets/js/store-ui.js', array(), SONIX_CORE_VERSION, true );
+		if ( wp_script_is( 'sonix-ui', 'registered' ) ) {
+			wp_register_script( 'sonix-store-ui', false, array( 'sonix-ui' ), SONIX_CORE_VERSION, true );
+		} else {
+			wp_register_script( 'sonix-store-ui', $theme_uri . '/assets/js/store-ui.js', array(), SONIX_CORE_VERSION, true );
+		}
 	}
 	if ( ! wp_script_is( 'sonix-activation-guide-js', 'registered' ) ) {
-		wp_register_script( 'sonix-activation-guide-js', $theme_uri . '/assets/js/sonix-wp.js', array( 'jquery' ), SONIX_CORE_VERSION, true );
+		if ( wp_script_is( 'sonix-wp', 'registered' ) ) {
+			wp_register_script( 'sonix-activation-guide-js', false, array( 'sonix-wp' ), SONIX_CORE_VERSION, true );
+		} else {
+			wp_register_script( 'sonix-activation-guide-js', $theme_uri . '/assets/js/sonix-wp.js', array( 'jquery' ), SONIX_CORE_VERSION, true );
+		}
 	}
 }
 add_action( 'wp_enqueue_scripts', 'sonix_core_register_assets', 15 );
 add_action( 'elementor/frontend/after_register_scripts', 'sonix_core_register_assets', 15 );
 add_action( 'elementor/frontend/after_register_styles', 'sonix_core_register_assets', 15 );
+
+/**
+ * Guarantee product_server taxonomy availability for Elementor widgets and importer
+ * even when loaded independently of theme hooks or product importer plugin.
+ */
+function sonix_core_ensure_server_taxonomy() {
+	if ( ! post_type_exists( 'product' ) || taxonomy_exists( 'product_server' ) ) {
+		return;
+	}
+	register_taxonomy(
+		'product_server',
+		array( 'product' ),
+		array(
+			'hierarchical'      => true,
+			'labels'            => array(
+				'name'          => __( 'السيرفرات', 'sonix-core' ),
+				'singular_name' => __( 'سيرفر', 'sonix-core' ),
+				'menu_name'     => __( 'السيرفرات', 'sonix-core' ),
+			),
+			'show_ui'           => true,
+			'show_admin_column' => true,
+			'show_in_rest'      => true,
+			'query_var'         => true,
+			'rewrite'           => array( 'slug' => 'server' ),
+		)
+	);
+}
+add_action( 'init', 'sonix_core_ensure_server_taxonomy', 12 );
 
 require_once SONIX_CORE_PATH . 'includes/class-sonix-settings.php';
 require_once SONIX_CORE_PATH . 'includes/class-sonix-cart-disabler.php';
@@ -216,3 +260,20 @@ function sonix_core_init() {
 	SONIX_Setup_Importer::instance();
 }
 add_action( 'plugins_loaded', 'sonix_core_init' );
+
+function sonix_core_maybe_flush_elementor_cache() {
+	$saved_ver = get_option( 'sonix_core_db_version', '' );
+	if ( SONIX_CORE_VERSION !== $saved_ver ) {
+		update_option( 'sonix_core_db_version', SONIX_CORE_VERSION );
+		if ( class_exists( '\Elementor\Plugin' ) && \Elementor\Plugin::$instance && \Elementor\Plugin::$instance->files_manager ) {
+			\Elementor\Plugin::$instance->files_manager->clear_cache();
+		}
+	}
+}
+add_action( 'elementor/init', 'sonix_core_maybe_flush_elementor_cache', 20 );
+
+function sonix_core_activate() {
+	delete_option( 'sonix_core_db_version' );
+}
+register_activation_hook( __FILE__, 'sonix_core_activate' );
+

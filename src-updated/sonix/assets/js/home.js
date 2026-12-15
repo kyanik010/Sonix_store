@@ -34,7 +34,8 @@
     }, { threshold: 0.5 });
 
     targets.forEach(function (el) {
-      if (!el.classList.contains('osma-dot') && !el.classList.contains('prod-dot')) {
+      if (!el.classList.contains('osma-dot') && !el.classList.contains('prod-dot') && el.dataset.sonixCounterBound !== '1') {
+        el.dataset.sonixCounterBound = '1';
         observer.observe(el);
       }
     });
@@ -42,7 +43,8 @@
 
   function initServerCarousel() {
     var stage = document.getElementById('osmaStageContainer');
-    if (!stage) return;
+    if (!stage || stage.dataset.sonixBound === '1') return;
+    stage.dataset.sonixBound = '1';
 
     var cards = Array.from(document.querySelectorAll('.osma-card-item'));
     var dots = Array.from(document.querySelectorAll('.osma-dot'));
@@ -182,7 +184,8 @@
 
   window.initCoverflowShowcase = function (wrapperId, prevId, nextId, dotsId) {
     var wrapper = document.getElementById(wrapperId);
-    if (!wrapper) return;
+    if (!wrapper || wrapper.dataset.sonixBound === '1') return;
+    wrapper.dataset.sonixBound = '1';
 
     var stage = wrapper.querySelector('.prod-coverflow-stage');
     var slides = Array.from(wrapper.querySelectorAll('.prod-coverflow-slide'));

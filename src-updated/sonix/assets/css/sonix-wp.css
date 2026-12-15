@@ -326,3 +326,9 @@
     font-weight: 800;
 }
 
+/* Ensure Elementor editor & dynamically previewed widgets remain visible under AOS */
+.elementor-editor-active [data-aos],
+.elementor-editor-preview [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+}

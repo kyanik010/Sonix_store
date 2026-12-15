@@ -227,6 +227,9 @@ class SONIX_Widget_Server_Products_Grid extends \Elementor\Widget_Base {
 	}
 
 	protected function render() {
+		wp_enqueue_style( 'sonix-page-home' );
+		wp_enqueue_script( 'sonix-home-js' );
+
 		$settings    = $this->get_settings_for_display();
 		$custom_slug = isset( $settings['custom_category_slug'] ) ? trim( (string) $settings['custom_category_slug'] ) : '';
 		$select_slug = isset( $settings['category_slug'] ) ? trim( (string) $settings['category_slug'] ) : '';

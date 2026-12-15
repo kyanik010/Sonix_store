@@ -5,6 +5,15 @@
 
   if (window.AOS && typeof window.AOS.init === 'function') {
     window.AOS.init({ once: true, duration: 650, offset: 60 });
+    window.addEventListener('elementor/frontend/init', function () {
+      if (window.elementorFrontend && window.elementorFrontend.hooks && typeof window.elementorFrontend.hooks.addAction === 'function') {
+        window.elementorFrontend.hooks.addAction('frontend/element_ready/global', function () {
+          if (window.AOS && typeof window.AOS.refreshHard === 'function') {
+            window.AOS.refreshHard();
+          }
+        });
+      }
+    });
   }
 
   var DEFAULT_THEME = document.documentElement.getAttribute('data-theme') || 'official-white';
