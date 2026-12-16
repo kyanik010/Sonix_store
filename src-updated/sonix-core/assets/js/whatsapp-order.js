@@ -231,11 +231,24 @@
     document.querySelectorAll('.sonix-order-box').forEach(initOrderBox);
   }
 
-  document.addEventListener('DOMContentLoaded', initAll);
+  function registerElementorOrderHook() {
+    if (window.elementorFrontend && window.elementorFrontend.hooks && !window.__sonixOrderBoxElementorBound) {
+      window.__sonixOrderBoxElementorBound = true;
+      window.elementorFrontend.hooks.addAction('frontend/element_ready/sonix-product-order-box.default', function ($scope) {
+        var el = $scope && $scope[0] ? $scope[0].querySelector('.sonix-order-box') : null;
+        if (el) initOrderBox(el);
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    initAll();
+    registerElementorOrderHook();
+  });
+
   if (window.elementorFrontend && window.elementorFrontend.hooks) {
-    window.elementorFrontend.hooks.addAction('frontend/element_ready/sonix-product-order-box.default', function ($scope) {
-      var el = $scope && $scope[0] ? $scope[0].querySelector('.sonix-order-box') : null;
-      if (el) initOrderBox(el);
-    });
+    registerElementorOrderHook();
+  } else if (window.jQuery) {
+    window.jQuery(window).on('elementor/frontend/init', registerElementorOrderHook);
   }
 })();

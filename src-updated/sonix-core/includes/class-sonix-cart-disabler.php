@@ -46,7 +46,7 @@ class SONIX_Cart_Disabler {
 	}
 
 	public function intercept_direct_add_to_cart() {
-		if ( is_admin() || wp_doing_ajax() || ! $this->is_enabled() ) {
+		if ( is_admin() || wp_doing_ajax() || isset( $_GET['elementor-preview'] ) || ! $this->is_enabled() ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 			return;
 		}
 		if ( isset( $_REQUEST['add-to-cart'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
@@ -61,7 +61,7 @@ class SONIX_Cart_Disabler {
 	}
 
 	public function redirect_cart_and_checkout() {
-		if ( is_admin() || wp_doing_ajax() || ! $this->is_enabled() || ! function_exists( 'is_cart' ) ) {
+		if ( is_admin() || wp_doing_ajax() || isset( $_GET['elementor-preview'] ) || ! $this->is_enabled() || ! function_exists( 'is_cart' ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 			return;
 		}
 		if ( is_cart() || is_checkout() ) {

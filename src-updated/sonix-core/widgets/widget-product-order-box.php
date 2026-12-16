@@ -83,7 +83,7 @@ class SONIX_Widget_Product_Order_Box extends \Elementor\Widget_Base {
 		$pid      = ! empty( $settings['product_id'] ) ? absint( $settings['product_id'] ) : get_the_ID();
 		$product  = $pid ? wc_get_product( $pid ) : null;
 		if ( ! $product || ! is_a( $product, 'WC_Product' ) ) {
-			if ( \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
+			if ( class_exists( '\Elementor\Plugin' ) && \Elementor\Plugin::$instance && \Elementor\Plugin::$instance->editor && \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
 				echo '<div class="sonix-notice" style="text-align:center;">اختر معرّف منتج WooCommerce من إعدادات العنصر أو استخدمه داخل صفحة منتج.</div>';
 			}
 			return;

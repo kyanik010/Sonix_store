@@ -158,36 +158,39 @@ function sonix_core_render_product_card( $product ) {
  * Register SONIX Core assets & Elementor widget dependency aliases reliably.
  */
 function sonix_core_register_assets() {
-	wp_register_style( 'sonix-whatsapp-order', SONIX_CORE_URL . 'assets/css/whatsapp-order.css', array(), SONIX_CORE_VERSION );
-	wp_register_script( 'sonix-whatsapp-order', SONIX_CORE_URL . 'assets/js/whatsapp-order.js', array(), SONIX_CORE_VERSION, true );
-	wp_register_style( 'sonix-addons-section', SONIX_CORE_URL . 'assets/css/addons-section.css', array(), SONIX_CORE_VERSION );
+	$base_dep = wp_style_is( 'sonix-base', 'registered' ) ? array( 'sonix-base' ) : array();
 
-	// Register alias handles used by custom Elementor widgets so dependencies always resolve
+	wp_register_style( 'sonix-whatsapp-order', SONIX_CORE_URL . 'assets/css/whatsapp-order.css', $base_dep, SONIX_CORE_VERSION );
+	wp_register_script( 'sonix-whatsapp-order', SONIX_CORE_URL . 'assets/js/whatsapp-order.js', array( 'jquery' ), SONIX_CORE_VERSION, true );
+	wp_register_style( 'sonix-addons-section', SONIX_CORE_URL . 'assets/css/addons-section.css', $base_dep, SONIX_CORE_VERSION );
+
+	// Register alias handles used by custom Elementor widgets so dependencies always resolve.
 	$theme_uri = get_template_directory_uri();
 	if ( ! wp_style_is( 'sonix-page-home', 'registered' ) ) {
-		wp_register_style( 'sonix-page-home', $theme_uri . '/assets/css/pages/home.css', array(), SONIX_CORE_VERSION );
+		wp_register_style( 'sonix-page-home', $theme_uri . '/assets/css/pages/home.css', $base_dep, SONIX_CORE_VERSION );
 	}
 	if ( ! wp_style_is( 'sonix-page-categories', 'registered' ) ) {
-		wp_register_style( 'sonix-page-categories', $theme_uri . '/assets/css/pages/categories.css', array(), SONIX_CORE_VERSION );
+		wp_register_style( 'sonix-page-categories', $theme_uri . '/assets/css/pages/categories.css', $base_dep, SONIX_CORE_VERSION );
 	}
 	if ( ! wp_style_is( 'sonix-page-offers', 'registered' ) ) {
-		wp_register_style( 'sonix-page-offers', $theme_uri . '/assets/css/pages/offers.css', array(), SONIX_CORE_VERSION );
+		wp_register_style( 'sonix-page-offers', $theme_uri . '/assets/css/pages/offers.css', $base_dep, SONIX_CORE_VERSION );
 	}
 	if ( ! wp_style_is( 'sonix-page-about', 'registered' ) ) {
-		wp_register_style( 'sonix-page-about', $theme_uri . '/assets/css/pages/about.css', array(), SONIX_CORE_VERSION );
+		wp_register_style( 'sonix-page-about', $theme_uri . '/assets/css/pages/about.css', $base_dep, SONIX_CORE_VERSION );
 	}
 	if ( ! wp_style_is( 'sonix-page-contact', 'registered' ) ) {
-		wp_register_style( 'sonix-page-contact', $theme_uri . '/assets/css/pages/contact.css', array(), SONIX_CORE_VERSION );
+		wp_register_style( 'sonix-page-contact', $theme_uri . '/assets/css/pages/contact.css', $base_dep, SONIX_CORE_VERSION );
 	}
 	if ( ! wp_style_is( 'sonix-page-activation-guide', 'registered' ) ) {
-		wp_register_style( 'sonix-page-activation-guide', $theme_uri . '/assets/css/pages/activation-guide.css', array(), SONIX_CORE_VERSION );
+		wp_register_style( 'sonix-page-activation-guide', $theme_uri . '/assets/css/pages/activation-guide.css', $base_dep, SONIX_CORE_VERSION );
 	}
 
 	if ( ! wp_script_is( 'sonix-home-js', 'registered' ) ) {
 		if ( wp_script_is( 'sonix-home', 'registered' ) ) {
 			wp_register_script( 'sonix-home-js', false, array( 'sonix-home' ), SONIX_CORE_VERSION, true );
 		} else {
-			wp_register_script( 'sonix-home-js', $theme_uri . '/assets/js/home.js', array(), SONIX_CORE_VERSION, true );
+			$home_deps = wp_script_is( 'sonix-ui', 'registered' ) ? array( 'jquery', 'sonix-ui' ) : array( 'jquery' );
+			wp_register_script( 'sonix-home-js', $theme_uri . '/assets/js/home.js', $home_deps, SONIX_CORE_VERSION, true );
 		}
 	}
 	if ( ! wp_script_is( 'sonix-offers-js', 'registered' ) ) {
@@ -215,6 +218,27 @@ function sonix_core_register_assets() {
 add_action( 'wp_enqueue_scripts', 'sonix_core_register_assets', 15 );
 add_action( 'elementor/frontend/after_register_scripts', 'sonix_core_register_assets', 15 );
 add_action( 'elementor/frontend/after_register_styles', 'sonix_core_register_assets', 15 );
+
+/**
+ * Ensure custom SONIX widget styles and scripts are available in Elementor Preview
+ * so drag-and-drop widget additions render immediately inside the Editor iframe.
+ */
+function sonix_core_enqueue_preview_styles() {
+	sonix_core_register_assets();
+	wp_enqueue_style( 'sonix-page-home' );
+	wp_enqueue_style( 'sonix-addons-section' );
+	wp_enqueue_style( 'sonix-whatsapp-order' );
+}
+add_action( 'elementor/preview/enqueue_styles', 'sonix_core_enqueue_preview_styles' );
+
+function sonix_core_enqueue_preview_scripts() {
+	sonix_core_register_assets();
+	wp_enqueue_script( 'sonix-store-ui' );
+	wp_enqueue_script( 'sonix-home-js' );
+	wp_enqueue_script( 'sonix-offers-js' );
+	wp_enqueue_script( 'sonix-whatsapp-order' );
+}
+add_action( 'elementor/preview/enqueue_scripts', 'sonix_core_enqueue_preview_scripts' );
 
 /**
  * Guarantee product_server taxonomy availability for Elementor widgets and importer

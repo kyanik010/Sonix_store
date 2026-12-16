@@ -9,6 +9,50 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+if ( ! function_exists( 'sonix_is_elementor_preview_or_edit' ) ) {
+	/**
+	 * Detect whether the current request is rendering inside Elementor Editor or Preview iframe.
+	 *
+	 * Inside Elementor Editor's preview iframe (`?elementor-preview=ID`), `$editor->is_edit_mode()`
+	 * can return false while `$preview->is_preview_mode()` and `$_GET['elementor-preview']` are true.
+	 * Checking all signals ensures `front-page.php` and page templates always output `the_content()`.
+	 *
+	 * @param int $post_id Optional post ID to check.
+	 * @return bool
+	 */
+	function sonix_is_elementor_preview_or_edit( $post_id = 0 ) {
+		$post_id = absint( $post_id );
+
+		if ( isset( $_GET['elementor-preview'] ) && is_user_logged_in() ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			$preview_id = absint( wp_unslash( $_GET['elementor-preview'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			$can_edit   = $post_id > 0 ? current_user_can( 'edit_post', $post_id ) : ( current_user_can( 'edit_pages' ) || current_user_can( 'edit_posts' ) );
+			if ( $can_edit && ( 0 === $post_id || 0 === $preview_id || $preview_id === $post_id ) ) {
+				return true;
+			}
+		}
+
+		if ( class_exists( '\Elementor\Plugin' ) && isset( \Elementor\Plugin::$instance ) && \Elementor\Plugin::$instance ) {
+			$el = \Elementor\Plugin::$instance;
+			if ( isset( $el->editor ) && $el->editor && method_exists( $el->editor, 'is_edit_mode' ) ) {
+				$is_edit = $post_id > 0 ? $el->editor->is_edit_mode( $post_id ) : $el->editor->is_edit_mode();
+				if ( $is_edit ) {
+					return true;
+				}
+			}
+			if ( isset( $el->preview ) && $el->preview && method_exists( $el->preview, 'is_preview_mode' ) ) {
+				$is_preview = $post_id > 0
+					? ( $el->preview->is_preview_mode( $post_id ) || $el->preview->is_preview_mode() )
+					: $el->preview->is_preview_mode();
+				if ( $is_preview ) {
+					return true;
+				}
+			}
+		}
+
+		return false;
+	}
+}
+
 if ( ! function_exists( 'sonix_theme_setup' ) ) {
 	function sonix_theme_setup() {
 		load_theme_textdomain( 'sonix', SONIX_THEME_DIR . '/languages' );

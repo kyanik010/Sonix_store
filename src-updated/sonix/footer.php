@@ -146,8 +146,9 @@ $payments_uri   = SONIX_THEME_URI . '/assets/images/payments/';
 	</button>
 
 	<?php
+	$is_el_preview   = function_exists( 'sonix_is_elementor_preview_or_edit' ) && sonix_is_elementor_preview_or_edit();
 	$show_live_popup = class_exists( 'SONIX_Settings' ) ? SONIX_Settings::get_bool( 'show_live_popup', (bool) get_theme_mod( 'sonix_show_live_popup', true ) ) : (bool) get_theme_mod( 'sonix_show_live_popup', true );
-	if ( is_front_page() && $show_live_popup ) :
+	if ( ! $is_el_preview && is_front_page() && $show_live_popup ) :
 		?>
 		<div class="live-review-popup" id="liveReviewPopup" aria-live="polite">
 			<button type="button" class="live-review-close" onclick="closeLiveReviewPopup()" title="<?php esc_attr_e( 'إغلاق', 'sonix' ); ?>">&times;</button>

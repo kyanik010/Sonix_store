@@ -159,7 +159,10 @@ $search_term = get_search_query();
 	</aside>
 
 	<main>
-		<?php if ( function_exists( 'wc_print_notices' ) ) : ?>
+		<?php
+		$is_el_preview = function_exists( 'sonix_is_elementor_preview_or_edit' ) && sonix_is_elementor_preview_or_edit();
+		if ( ! $is_el_preview && function_exists( 'wc_print_notices' ) ) :
+			?>
 			<div class="container">
 				<div class="flash-alerts" id="flashAlerts">
 					<?php wc_print_notices(); ?>

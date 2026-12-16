@@ -4,16 +4,35 @@
   var THEME_KEY = 'sonix_store_theme';
 
   if (window.AOS && typeof window.AOS.init === 'function') {
-    window.AOS.init({ once: true, duration: 650, offset: 60 });
-    window.addEventListener('elementor/frontend/init', function () {
-      if (window.elementorFrontend && window.elementorFrontend.hooks && typeof window.elementorFrontend.hooks.addAction === 'function') {
-        window.elementorFrontend.hooks.addAction('frontend/element_ready/global', function () {
-          if (window.AOS && typeof window.AOS.refreshHard === 'function') {
-            window.AOS.refreshHard();
-          }
-        });
+    var isElEditor = document.body && document.body.classList.contains('elementor-editor-active');
+    window.AOS.init({ once: true, duration: 650, offset: 60, disable: isElEditor });
+
+    var bindAosElementorHook = function () {
+      if (!window.elementorFrontend || !window.elementorFrontend.hooks || typeof window.elementorFrontend.hooks.addAction !== 'function') {
+        return;
       }
-    });
+      if (window.__sonixAosElementorBound) return;
+      window.__sonixAosElementorBound = true;
+      window.elementorFrontend.hooks.addAction('frontend/element_ready/global', function ($scope) {
+        if (document.body && document.body.classList.contains('elementor-editor-active') && $scope && $scope[0]) {
+          $scope[0].querySelectorAll('[data-aos]').forEach(function (el) {
+            el.classList.add('aos-init', 'aos-animate');
+          });
+        }
+        if (window.AOS && typeof window.AOS.refreshHard === 'function') {
+          window.AOS.refreshHard();
+        }
+      });
+    };
+
+    if (window.elementorFrontend && window.elementorFrontend.hooks) {
+      bindAosElementorHook();
+    } else {
+      if (window.jQuery) {
+        window.jQuery(window).on('elementor/frontend/init', bindAosElementorHook);
+      }
+      window.addEventListener('elementor/frontend/init', bindAosElementorHook);
+    }
   }
 
   var DEFAULT_THEME = document.documentElement.getAttribute('data-theme') || 'official-white';

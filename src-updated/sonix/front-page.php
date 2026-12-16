@@ -12,7 +12,26 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 get_header();
 
-$front_page_id     = (int) get_queried_object_id();
+$front_page_id               = (int) get_queried_object_id();
+$is_elementor_preview_active = function_exists( 'sonix_is_elementor_preview_or_edit' )
+	? sonix_is_elementor_preview_or_edit( $front_page_id )
+	: isset( $_GET['elementor-preview'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+
+if ( $is_elementor_preview_active && have_posts() ) :
+	?>
+	<div class="sonix-elementor-fullwidth">
+		<?php
+		while ( have_posts() ) :
+			the_post();
+			the_content();
+		endwhile;
+		?>
+	</div>
+	<?php
+	get_footer();
+	return;
+endif;
+
 $el_edit_mode      = $front_page_id > 0 ? (string) get_post_meta( $front_page_id, '_elementor_edit_mode', true ) : '';
 $el_raw_data       = $front_page_id > 0 ? get_post_meta( $front_page_id, '_elementor_data', true ) : '';
 $elementor_active  = ( $front_page_id > 0 && 'builder' === $el_edit_mode && '' !== trim( (string) $el_raw_data ) );
@@ -72,10 +91,16 @@ if ( $elementor_active && have_posts() ) :
 			|| false !== strpos( $el_rendered, 'osma-server-section' )
 			|| false !== strpos( $el_rendered, 'sonix-notice' )
 		);
-		$is_editor_mode = ( class_exists( '\Elementor\Plugin' ) && \Elementor\Plugin::$instance && \Elementor\Plugin::$instance->editor && \Elementor\Plugin::$instance->editor->is_edit_mode() );
+		$has_rendered_widget   = ( false !== strpos( $el_rendered, 'elementor-widget-' ) );
+		$has_visual_output     = (
+			'' !== trim( wp_strip_all_tags( $el_rendered ) )
+			|| false !== strpos( $el_rendered, '<img' )
+			|| false !== strpos( $el_rendered, '<svg' )
+			|| false !== strpos( $el_rendered, '<video' )
+		);
 
-		if ( $is_editor_mode || $has_storefront_markup || ( $el_stats['total_widgets'] > 0 && $el_stats['empty_columns'] < 2 && '' !== trim( wp_strip_all_tags( $el_rendered ) ) ) ) {
-			echo $el_rendered; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		if ( $has_storefront_markup || ( $el_stats['total_widgets'] > 0 && $has_rendered_widget && $has_visual_output ) ) {
+			echo '<div class="sonix-elementor-fullwidth">' . $el_rendered . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			get_footer();
 			return;
 		}
@@ -107,13 +132,13 @@ if ( empty( $carousel_servers ) && ! empty( $fallback_servers ) ) {
 </div>
 <?php
 if ( ! $elementor_active && ! $el_has_empty_trap && have_posts() ) :
-    while ( have_posts() ) :
-        the_post();
-        $raw_content = trim( get_the_content() );
-        if ( '' !== $raw_content ) :
-            the_content();
-        endif;
-    endwhile;
+	while ( have_posts() ) :
+		the_post();
+		$raw_content = trim( get_the_content() );
+		if ( '' !== $raw_content ) :
+			the_content();
+		endif;
+	endwhile;
 endif;
 ?>
 

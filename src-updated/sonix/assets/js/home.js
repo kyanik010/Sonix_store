@@ -18,8 +18,9 @@
     }, 16);
   }
 
-  function initCounters() {
-    var targets = document.querySelectorAll('[data-target]');
+  function initCounters(scope) {
+    var root = scope && scope.querySelectorAll ? scope : document;
+    var targets = root.querySelectorAll('[data-target]');
     if (!targets.length || typeof IntersectionObserver === 'undefined') return;
 
     var observer = new IntersectionObserver(function (entries) {
@@ -41,17 +42,19 @@
     });
   }
 
-  function initServerCarousel() {
-    var stage = document.getElementById('osmaStageContainer');
+  function initServerCarousel(scope) {
+    var root = scope && scope.querySelector ? scope : document;
+    var stage = root.querySelector('#osmaStageContainer') || document.getElementById('osmaStageContainer');
     if (!stage || stage.dataset.sonixBound === '1') return;
     stage.dataset.sonixBound = '1';
 
-    var cards = Array.from(document.querySelectorAll('.osma-card-item'));
-    var dots = Array.from(document.querySelectorAll('.osma-dot'));
-    var prevBtn = document.getElementById('osmaPrevBtn');
-    var nextBtn = document.getElementById('osmaNextBtn');
-    var activeName = document.getElementById('osmaActiveName');
-    var activeTaglineText = document.getElementById('osmaActiveTaglineText');
+    var section = stage.closest ? (stage.closest('.osma-server-section') || root) : root;
+    var cards = Array.from(section.querySelectorAll('.osma-card-item'));
+    var dots = Array.from(section.querySelectorAll('.osma-dot'));
+    var prevBtn = section.querySelector('#osmaPrevBtn');
+    var nextBtn = section.querySelector('#osmaNextBtn');
+    var activeName = section.querySelector('#osmaActiveName');
+    var activeTaglineText = section.querySelector('#osmaActiveTaglineText');
 
     var total = cards.length;
     if (total === 0) return;
@@ -130,8 +133,9 @@
           updateShowcase(idx);
           resetAutoPlay();
         } else {
+          var isEditor = document.body && document.body.classList.contains('elementor-editor-active');
           var url = card.getAttribute('data-url');
-          if (url) window.location.href = url;
+          if (url && !isEditor) window.location.href = url;
         }
       });
     });
@@ -182,16 +186,17 @@
     startAutoPlay();
   }
 
-  window.initCoverflowShowcase = function (wrapperId, prevId, nextId, dotsId) {
-    var wrapper = document.getElementById(wrapperId);
+  window.initCoverflowShowcase = function (wrapperId, prevId, nextId, dotsId, scope) {
+    var root = scope && scope.querySelector ? scope : document;
+    var wrapper = root.querySelector('#' + wrapperId) || document.getElementById(wrapperId);
     if (!wrapper || wrapper.dataset.sonixBound === '1') return;
     wrapper.dataset.sonixBound = '1';
 
     var stage = wrapper.querySelector('.prod-coverflow-stage');
     var slides = Array.from(wrapper.querySelectorAll('.prod-coverflow-slide'));
-    var prevBtn = document.getElementById(prevId);
-    var nextBtn = document.getElementById(nextId);
-    var dotsContainer = document.getElementById(dotsId);
+    var prevBtn = wrapper.querySelector('#' + prevId) || document.getElementById(prevId);
+    var nextBtn = wrapper.querySelector('#' + nextId) || document.getElementById(nextId);
+    var dotsContainer = wrapper.querySelector('#' + dotsId) || document.getElementById(dotsId);
     var dots = dotsContainer ? Array.from(dotsContainer.querySelectorAll('.prod-dot')) : [];
 
     var total = slides.length;
@@ -319,9 +324,42 @@
     }
   };
 
+  function initAllHomeWidgets(scope) {
+    initCounters(scope);
+    initServerCarousel(scope);
+    window.initCoverflowShowcase('latestProductsShowcase', 'latestPrevBtn', 'latestNextBtn', 'latestCoverflowDots', scope);
+  }
+
+  function registerElementorHomeHooks() {
+    if (!window.elementorFrontend || !window.elementorFrontend.hooks || typeof window.elementorFrontend.hooks.addAction !== 'function') {
+      return;
+    }
+    if (window.__sonixHomeElementorBound) return;
+    window.__sonixHomeElementorBound = true;
+
+    window.elementorFrontend.hooks.addAction('frontend/element_ready/sonix-stats-strip.default', function ($scope) {
+      initCounters($scope && $scope[0] ? $scope[0] : document);
+    });
+    window.elementorFrontend.hooks.addAction('frontend/element_ready/sonix-server-carousel-3d.default', function ($scope) {
+      initServerCarousel($scope && $scope[0] ? $scope[0] : document);
+    });
+    window.elementorFrontend.hooks.addAction('frontend/element_ready/sonix-coverflow-showcase.default', function ($scope) {
+      var scopeEl = $scope && $scope[0] ? $scope[0] : document;
+      window.initCoverflowShowcase('latestProductsShowcase', 'latestPrevBtn', 'latestNextBtn', 'latestCoverflowDots', scopeEl);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
-    initCounters();
-    initServerCarousel();
-    window.initCoverflowShowcase('latestProductsShowcase', 'latestPrevBtn', 'latestNextBtn', 'latestCoverflowDots');
+    initAllHomeWidgets(document);
+    registerElementorHomeHooks();
   });
+
+  if (window.elementorFrontend && window.elementorFrontend.hooks) {
+    registerElementorHomeHooks();
+  } else {
+    if (window.jQuery) {
+      window.jQuery(window).on('elementor/frontend/init', registerElementorHomeHooks);
+    }
+    window.addEventListener('elementor/frontend/init', registerElementorHomeHooks);
+  }
 })();

@@ -205,7 +205,7 @@ class SONIX_Widget_Addons_Section extends \Elementor\Widget_Base {
 
 	protected function render() {
 		if ( class_exists( 'SONIX_Settings' ) && ! SONIX_Settings::get_bool( 'show_addons_section', true ) ) {
-			if ( \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
+			if ( class_exists( '\Elementor\Plugin' ) && \Elementor\Plugin::$instance && \Elementor\Plugin::$instance->editor && \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
 				echo '<div class="sonix-notice" style="text-align:center;">قسم الإضافات مخفي حالياً من إعدادات متجر SONIX.</div>';
 			}
 			return;

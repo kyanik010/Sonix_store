@@ -134,7 +134,8 @@ $categories_spec = array(
 	if ( have_posts() ) :
 		while ( have_posts() ) :
 			the_post();
-			if ( '' !== trim( get_the_content() ) ) :
+			$is_el_preview = function_exists( 'sonix_is_elementor_preview_or_edit' ) && sonix_is_elementor_preview_or_edit( get_the_ID() );
+			if ( $is_el_preview || '' !== trim( get_the_content() ) ) :
 				?>
 				<div class="sonix-gutenberg-content card-store" style="margin-top:28px;">
 					<?php the_content(); ?>
