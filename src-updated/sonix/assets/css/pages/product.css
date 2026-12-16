@@ -755,3 +755,33 @@
     .trusted-cert-desc { font-size: 11.5px !important; }
     .trusted-cert-footer { font-size: 10.5px !important; }
 }
+
+
+/* ── Mobile Product Overflow Fix (2026-12-16) ── */
+@media (max-width: 900px) {
+    .product-details-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .product-details-grid > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .sonix-order-box {
+        min-width: 0;
+        max-width: 100%;
+    }
+    .sonix-order-box .buy-actions {
+        min-width: 0;
+        max-width: 100%;
+        flex-wrap: nowrap !important;
+    }
+    .sonix-order-box .buy-actions .btn-store {
+        white-space: normal !important;
+        min-width: 0;
+        line-height: 1.35;
+        text-align: center;
+    }
+}
