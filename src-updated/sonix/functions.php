@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SONIX_THEME_VERSION', '2.0.0' );
+define( 'SONIX_THEME_VERSION', '2.0.1' );
 define( 'SONIX_THEME_DIR', get_template_directory() );
 define( 'SONIX_THEME_URI', get_template_directory_uri() );
 
